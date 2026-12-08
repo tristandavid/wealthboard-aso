@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Weekly keyword rank check for WealthBoard in the US, Canada and the EU storefronts.
+"""Weekly keyword rank check for WealthBoard and Transly Pocket in the US, Canada and the EU storefronts.
 
 Each country is searched with the English terms plus the terms in its local language(s)
-(keywords.json). The Canada-only terms (TFSA, RRSP, Canadian stocks) are searched only
-in Canada. Results are appended to data/ranks.csv: one row per country, language and term.
+(keywords-<app>.json). The Canada-only terms (TFSA, RRSP, Canadian stocks) are searched only
+in Canada. Results are appended to one CSV per app: one row per country, language and term.
 Rank is the 1-based position in the first 200 (iOS) / 250 (Android) results; empty = not found.
 
 iOS: Apple's public iTunes Search API.  Android: google-play-scraper via check_play.mjs.
@@ -19,30 +19,36 @@ COUNTRY_LANGS = {
     "mt": [], "nl": ["nl"], "pl": ["pl"], "pt": ["pt"], "ro": ["ro"], "sk": ["sk"],
     "si": ["sl"], "es": ["es"], "se": ["sv"],
 }
-CANADA_ONLY = {"TFSA tracker", "RRSP tracker", "Canadian dividend stocks"}
-IOS_NAME = "wealthboard"          # matched against the app name, lowercase
-PLAY_ID = "ca.tristan.portfolio"  # Google Play package name
+# The apps to check. "ios" matches the result by App Store id (exact) or by name (lowercase,
+# contained in the app name).
+APPS = [
+    {"name": "wealthboard", "keywords": "keywords-wealthboard.json", "out": "data/ranks.csv",
+     "ios": {"name": "wealthboard"}, "play": "ca.tristan.portfolio",
+     "canada_only": {"TFSA tracker", "RRSP tracker", "Canadian dividend stocks"}},
+    {"name": "transly", "keywords": "keywords-transly.json", "out": "data/ranks-transly.csv",
+     "ios": {"id": 6816796550}, "play": "com.translypocket.app",
+     "canada_only": set()},
+]
 IOS_DELAY = 3.5                   # seconds between iTunes calls (Apple allows roughly 20 a minute)
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "data", "ranks.csv")
 
 
-def load_terms():
-    with open(os.path.join(HERE, "keywords.json"), encoding="utf-8") as f:
+def load_terms(app):
+    with open(os.path.join(HERE, app["keywords"]), encoding="utf-8") as f:
         return json.load(f)
 
 
-def jobs_for(country, terms):
+def jobs_for(country, terms, canada_only=frozenset()):
     """[(lang, [terms])] for one country."""
     jobs = []
-    english = terms["en"] if country == "ca" else [t for t in terms["en"] if t not in CANADA_ONLY]
+    english = terms["en"] if country == "ca" else [t for t in terms["en"] if t not in canada_only]
     jobs.append(("en", english))
     for lang in COUNTRY_LANGS[country]:
         jobs.append((lang, terms[lang]))
     return jobs
 
 
-def ios_rank(term, country):
+def ios_rank(term, country, match):
     url = "https://itunes.apple.com/search?" + urllib.parse.urlencode(
         {"term": term, "country": country, "entity": "software", "limit": 200}
     )
@@ -51,7 +57,10 @@ def ios_rank(term, country):
             with urllib.request.urlopen(url, timeout=30) as r:
                 results = json.load(r).get("results", [])
             for i, app in enumerate(results, 1):
-                if IOS_NAME in app.get("trackName", "").lower():
+                if "id" in match:
+                    if app.get("trackId") == match["id"]:
+                        return i
+                elif match["name"] in app.get("trackName", "").lower():
                     return i
             return ""
         except urllib.error.HTTPError as e:
@@ -62,40 +71,46 @@ def ios_rank(term, country):
     return ""
 
 
-def play_ranks(country, lang, terms):
+def play_ranks(country, lang, play_id, terms):
     script = os.path.join(HERE, "check_play.mjs")
     out = subprocess.run(
-        ["node", script, country, lang.split("-")[0], PLAY_ID] + terms,
+        ["node", script, country, lang.split("-")[0], play_id] + terms,
         capture_output=True, text=True, timeout=1500, check=True,
     ).stdout
     return json.loads(out)
 
 
-def main():
-    terms = load_terms()
+def run_app(app):
+    terms = load_terms(app)
     today = datetime.date.today().isoformat()
-    new_file = not os.path.exists(OUT)
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    with open(OUT, "a", newline="", encoding="utf-8") as f:
+    out = os.path.join(HERE, app["out"])
+    new_file = not os.path.exists(out)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new_file:
             w.writerow(["date", "country", "language", "keyword", "ios_rank", "android_rank"])
         for country in COUNTRY_LANGS:
-            for lang, batch in jobs_for(country, terms):
+            for lang, batch in jobs_for(country, terms, app["canada_only"]):
                 try:
-                    play = play_ranks(country, lang, batch)
+                    play = play_ranks(country, lang, app["play"], batch)
                 except Exception as e:  # keep the iOS results even if Play fails
-                    print("Play check failed for", country, lang, e, file=sys.stderr)
+                    print(app["name"], "Play check failed for", country, lang, e, file=sys.stderr)
                     play = {}
                 for t in batch:
                     try:
-                        ios = ios_rank(t, country)
+                        ios = ios_rank(t, country, app["ios"])
                     except Exception as e:
-                        print("iOS check failed for", country, t, e, file=sys.stderr)
+                        print(app["name"], "iOS check failed for", country, t, e, file=sys.stderr)
                         ios = ""
                     time.sleep(IOS_DELAY)
                     w.writerow([today, country.upper(), lang, t, ios, play.get(t, "")])
                 f.flush()
+
+
+def main():
+    for app in APPS:
+        run_app(app)
 
 
 if __name__ == "__main__":
