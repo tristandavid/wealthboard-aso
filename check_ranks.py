@@ -48,6 +48,19 @@ def jobs_for(country, terms, canada_only=frozenset()):
     jobs.append(("en", english))
     for lang in COUNTRY_LANGS[country]:
         jobs.append((lang, terms[lang]))
+    # "local" = terms searched only in one country (stock indexes, local market names).
+    # The "eu" entry applies to every country except the US and Canada.
+    local = dict(terms.get("local", {}).get(country, {}))
+    if country not in ("us", "ca"):
+        for lang, extra in terms.get("local", {}).get("eu", {}).items():
+            local[lang] = local.get(lang, []) + extra
+    for lang, extra in local.items():
+        for i, (l, batch) in enumerate(jobs):
+            if l == lang:
+                jobs[i] = (l, batch + [t for t in extra if t not in batch])
+                break
+        else:
+            jobs.append((lang, list(extra)))
     return jobs
 
 
