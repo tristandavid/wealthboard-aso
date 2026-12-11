@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Weekly keyword rank check for WealthBoard and Transly Pocket in the US, Canada and the EU storefronts.
+"""Weekly keyword rank check for WealthBoard, Transly Pocket and Pocket Playbox in the US, Canada and the EU storefronts.
 
 Each country is searched with the English terms plus the terms in its local language(s)
 (keywords-<app>.json). The Canada-only terms (TFSA, RRSP, Canadian stocks) are searched only
@@ -27,6 +27,9 @@ APPS = [
      "canada_only": {"TFSA tracker", "RRSP tracker", "Canadian dividend stocks"}},
     {"name": "transly", "keywords": "keywords-transly.json", "out": "data/ranks-transly.csv",
      "ios": {"id": 6816796550}, "play": "com.translypocket.app",
+     "canada_only": set()},
+    {"name": "pocketplaybox", "keywords": "keywords-pocketplaybox.json", "out": "data/ranks-pocketplaybox.csv",
+     "ios": {"id": 6836146177}, "play": "com.wealthboardapps.pocketplaybox",
      "canada_only": set()},
 ]
 IOS_DELAY = 3.5                   # seconds between iTunes calls (Apple allows roughly 20 a minute)
