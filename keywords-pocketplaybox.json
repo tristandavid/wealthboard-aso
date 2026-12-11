@@ -1,25 +1,251 @@
 {
-  "en": ["offline games", "no wifi games", "games without internet", "mini games", "puzzle games", "offline puzzle games", "brain games", "casual games"],
-  "fr-ca": ["jeux hors ligne", "jeux sans wifi", "jeux sans internet", "mini jeux", "jeux de puzzle", "jeux de puzzle hors ligne", "jeux de réflexion", "jeux casual"],
-  "fr": ["jeux hors ligne", "jeux sans wifi", "jeux sans internet", "mini jeux", "jeux de puzzle", "jeux de puzzle hors ligne", "jeux de réflexion", "jeux casual"],
-  "de": ["Offline Spiele", "Spiele ohne WLAN", "Spiele ohne Internet", "Minispiele", "Puzzlespiele", "Offline Puzzlespiele", "Denkspiele", "Casual Spiele"],
-  "es": ["juegos sin conexión", "juegos sin wifi", "juegos sin internet", "minijuegos", "juegos de puzzle", "juegos de puzzle sin conexión", "juegos mentales", "juegos casuales"],
-  "it": ["giochi offline", "giochi senza wifi", "giochi senza internet", "minigiochi", "giochi di puzzle", "giochi di puzzle offline", "giochi di logica", "giochi casual"],
-  "nl": ["offline spellen", "spellen zonder wifi", "spellen zonder internet", "minispellen", "puzzelspellen", "offline puzzelspellen", "breinspellen", "casual spellen"],
-  "pl": ["gry offline", "gry bez wifi", "gry bez internetu", "minigry", "gry logiczne", "gry logiczne offline", "gry na myślenie", "gry casualowe"],
-  "pt": ["jogos offline", "jogos sem wifi", "jogos sem internet", "minijogos", "jogos de quebra-cabeça", "jogos de quebra-cabeça offline", "jogos de raciocínio", "jogos casuais"],
-  "ro": ["jocuri offline", "jocuri fără wifi", "jocuri fără internet", "mini jocuri", "jocuri puzzle", "jocuri puzzle offline", "jocuri de logică", "jocuri casual"],
-  "sv": ["offlinespel", "spel utan wifi", "spel utan internet", "minispel", "pusselspel", "offline pusselspel", "hjärnspel", "casual spel"],
-  "da": ["offline spil", "spil uden wifi", "spil uden internet", "minispil", "puslespil", "offline puslespil", "hjernespil", "casual spil"],
-  "fi": ["offline pelit", "pelit ilman wifiä", "pelit ilman internetiä", "minipelit", "pulmapelit", "offline pulmapelit", "aivopelit", "casual pelit"],
-  "el": ["παιχνίδια χωρίς σύνδεση", "παιχνίδια χωρίς wifi", "παιχνίδια χωρίς ίντερνετ", "μίνι παιχνίδια", "παιχνίδια γρίφων", "παιχνίδια γρίφων χωρίς σύνδεση", "παιχνίδια μυαλού", "χαλαρά παιχνίδια"],
-  "hu": ["offline játékok", "wifi nélküli játékok", "internet nélküli játékok", "minijátékok", "kirakós játékok", "offline kirakós játékok", "agytorna játékok", "casual játékok"],
-  "cs": ["offline hry", "hry bez wifi", "hry bez internetu", "minihry", "logické hry", "offline logické hry", "hry na přemýšlení", "casual hry"],
-  "sk": ["offline hry", "hry bez wifi", "hry bez internetu", "minihry", "logické hry", "offline logické hry", "hry na premýšľanie", "casual hry"],
-  "bg": ["офлайн игри", "игри без wifi", "игри без интернет", "мини игри", "пъзел игри", "офлайн пъзел игри", "игри за ума", "казуални игри"],
-  "hr": ["offline igre", "igre bez wifi-ja", "igre bez interneta", "mini igre", "igre slagalice", "offline igre slagalice", "igre za mozak", "casual igre"],
-  "sl": ["igre brez povezave", "igre brez wifi", "igre brez interneta", "mini igre", "igre ugank", "igre ugank brez povezave", "igre za možgane", "casual igre"],
-  "et": ["offline mängud", "mängud ilma wifita", "mängud ilma internetita", "minimängud", "puslemängud", "offline puslemängud", "ajumängud", "casual mängud"],
-  "lv": ["bezsaistes spēles", "spēles bez wifi", "spēles bez interneta", "mini spēles", "puzles spēles", "bezsaistes puzles spēles", "smadzeņu spēles", "casual spēles"],
-  "lt": ["offline žaidimai", "žaidimai be wifi", "žaidimai be interneto", "mini žaidimai", "galvosūkių žaidimai", "offline galvosūkių žaidimai", "smegenų žaidimai", "casual žaidimai"]
+ "en": [
+  "offline games",
+  "no wifi games",
+  "games without internet",
+  "mini games",
+  "puzzle games",
+  "offline puzzle games",
+  "brain games",
+  "casual games"
+ ],
+ "fr-ca": [
+  "jeux hors ligne",
+  "jeux sans wifi",
+  "jeux sans internet",
+  "mini jeux",
+  "jeux de puzzle",
+  "jeux de puzzle hors ligne",
+  "jeux de réflexion",
+  "jeux casual"
+ ],
+ "fr": [
+  "jeux hors ligne",
+  "jeux sans wifi",
+  "jeux sans internet",
+  "mini jeux",
+  "jeux de puzzle",
+  "jeux de puzzle hors ligne",
+  "jeux de réflexion",
+  "jeux casual"
+ ],
+ "de": [
+  "Offline Spiele",
+  "Spiele ohne WLAN",
+  "Spiele ohne Internet",
+  "Minispiele",
+  "Puzzlespiele",
+  "Offline Puzzlespiele",
+  "Denkspiele",
+  "Casual Spiele"
+ ],
+ "es": [
+  "juegos sin conexión",
+  "juegos sin wifi",
+  "juegos sin internet",
+  "minijuegos",
+  "juegos de puzzle",
+  "juegos de puzzle sin conexión",
+  "juegos mentales",
+  "juegos casuales"
+ ],
+ "it": [
+  "giochi offline",
+  "giochi senza wifi",
+  "giochi senza internet",
+  "minigiochi",
+  "giochi di puzzle",
+  "giochi di puzzle offline",
+  "giochi di logica",
+  "giochi casual"
+ ],
+ "nl": [
+  "offline spellen",
+  "spellen zonder wifi",
+  "spellen zonder internet",
+  "minispellen",
+  "puzzelspellen",
+  "offline puzzelspellen",
+  "breinspellen",
+  "casual spellen"
+ ],
+ "pl": [
+  "gry offline",
+  "gry bez wifi",
+  "gry bez internetu",
+  "minigry",
+  "gry logiczne",
+  "gry logiczne offline",
+  "gry na myślenie",
+  "gry casualowe"
+ ],
+ "pt": [
+  "jogos offline",
+  "jogos sem wifi",
+  "jogos sem internet",
+  "minijogos",
+  "jogos de quebra-cabeça",
+  "jogos de quebra-cabeça offline",
+  "jogos de raciocínio",
+  "jogos casuais"
+ ],
+ "ro": [
+  "jocuri offline",
+  "jocuri fără wifi",
+  "jocuri fără internet",
+  "mini jocuri",
+  "jocuri puzzle",
+  "jocuri puzzle offline",
+  "jocuri de logică",
+  "jocuri casual"
+ ],
+ "sv": [
+  "offlinespel",
+  "spel utan wifi",
+  "spel utan internet",
+  "minispel",
+  "pusselspel",
+  "offline pusselspel",
+  "hjärnspel",
+  "casual spel"
+ ],
+ "da": [
+  "offline spil",
+  "spil uden wifi",
+  "spil uden internet",
+  "minispil",
+  "puslespil",
+  "offline puslespil",
+  "hjernespil",
+  "casual spil"
+ ],
+ "fi": [
+  "offline pelit",
+  "pelit ilman wifiä",
+  "pelit ilman internetiä",
+  "minipelit",
+  "pulmapelit",
+  "offline pulmapelit",
+  "aivopelit",
+  "casual pelit"
+ ],
+ "el": [
+  "παιχνίδια χωρίς σύνδεση",
+  "παιχνίδια χωρίς wifi",
+  "παιχνίδια χωρίς ίντερνετ",
+  "μίνι παιχνίδια",
+  "παιχνίδια γρίφων",
+  "παιχνίδια γρίφων χωρίς σύνδεση",
+  "παιχνίδια μυαλού",
+  "χαλαρά παιχνίδια"
+ ],
+ "hu": [
+  "offline játékok",
+  "wifi nélküli játékok",
+  "internet nélküli játékok",
+  "minijátékok",
+  "kirakós játékok",
+  "offline kirakós játékok",
+  "agytorna játékok",
+  "casual játékok"
+ ],
+ "cs": [
+  "offline hry",
+  "hry bez wifi",
+  "hry bez internetu",
+  "minihry",
+  "logické hry",
+  "offline logické hry",
+  "hry na přemýšlení",
+  "casual hry"
+ ],
+ "sk": [
+  "offline hry",
+  "hry bez wifi",
+  "hry bez internetu",
+  "minihry",
+  "logické hry",
+  "offline logické hry",
+  "hry na premýšľanie",
+  "casual hry"
+ ],
+ "bg": [
+  "офлайн игри",
+  "игри без wifi",
+  "игри без интернет",
+  "мини игри",
+  "пъзел игри",
+  "офлайн пъзел игри",
+  "игри за ума",
+  "казуални игри"
+ ],
+ "hr": [
+  "offline igre",
+  "igre bez wifi-ja",
+  "igre bez interneta",
+  "mini igre",
+  "igre slagalice",
+  "offline igre slagalice",
+  "igre za mozak",
+  "casual igre"
+ ],
+ "sl": [
+  "igre brez povezave",
+  "igre brez wifi",
+  "igre brez interneta",
+  "mini igre",
+  "igre ugank",
+  "igre ugank brez povezave",
+  "igre za možgane",
+  "casual igre"
+ ],
+ "et": [
+  "offline mängud",
+  "mängud ilma wifita",
+  "mängud ilma internetita",
+  "minimängud",
+  "puslemängud",
+  "offline puslemängud",
+  "ajumängud",
+  "casual mängud"
+ ],
+ "lv": [
+  "bezsaistes spēles",
+  "spēles bez wifi",
+  "spēles bez interneta",
+  "mini spēles",
+  "puzles spēles",
+  "bezsaistes puzles spēles",
+  "smadzeņu spēles",
+  "casual spēles"
+ ],
+ "lt": [
+  "offline žaidimai",
+  "žaidimai be wifi",
+  "žaidimai be interneto",
+  "mini žaidimai",
+  "galvosūkių žaidimai",
+  "offline galvosūkių žaidimai",
+  "smegenų žaidimai",
+  "casual žaidimai"
+ ],
+ "local": {
+  "us": {
+   "en": [
+    "Pocket Playbox",
+    "airplane mode games"
+   ]
+  },
+  "ca": {
+   "en": [
+    "Pocket Playbox",
+    "airplane mode games"
+   ]
+  },
+  "eu": {
+   "en": [
+    "airplane mode games"
+   ]
+  }
+ }
 }
