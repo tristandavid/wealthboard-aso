@@ -7,7 +7,13 @@
   "puzzle games",
   "offline puzzle games",
   "brain games",
-  "casual games"
+  "casual games",
+  "anti stress games",
+  "relaxing games",
+  "stress relief games",
+  "calming games",
+  "satisfying games",
+  "asmr games"
  ],
  "fr-ca": [
   "jeux hors ligne",
@@ -17,7 +23,12 @@
   "jeux de puzzle",
   "jeux de puzzle hors ligne",
   "jeux de réflexion",
-  "jeux casual"
+  "jeux casual",
+  "jeux anti-stress",
+  "jeux relaxants",
+  "jeux pour se détendre",
+  "jeux apaisants",
+  "jeux satisfaisants"
  ],
  "fr": [
   "jeux hors ligne",
@@ -27,7 +38,12 @@
   "jeux de puzzle",
   "jeux de puzzle hors ligne",
   "jeux de réflexion",
-  "jeux casual"
+  "jeux casual",
+  "jeux anti-stress",
+  "jeux relaxants",
+  "jeux pour se détendre",
+  "jeux apaisants",
+  "jeux satisfaisants"
  ],
  "de": [
   "Offline Spiele",
@@ -37,7 +53,12 @@
   "Puzzlespiele",
   "Offline Puzzlespiele",
   "Denkspiele",
-  "Casual Spiele"
+  "Casual Spiele",
+  "Antistress Spiele",
+  "Entspannungsspiele",
+  "entspannende Spiele",
+  "Stressabbau Spiele",
+  "beruhigende Spiele"
  ],
  "es": [
   "juegos sin conexión",
@@ -47,7 +68,12 @@
   "juegos de puzzle",
   "juegos de puzzle sin conexión",
   "juegos mentales",
-  "juegos casuales"
+  "juegos casuales",
+  "juegos antiestrés",
+  "juegos relajantes",
+  "juegos para relajarse",
+  "juegos contra el estrés",
+  "juegos satisfactorios"
  ],
  "it": [
   "giochi offline",
@@ -57,7 +83,12 @@
   "giochi di puzzle",
   "giochi di puzzle offline",
   "giochi di logica",
-  "giochi casual"
+  "giochi casual",
+  "giochi antistress",
+  "giochi rilassanti",
+  "giochi per rilassarsi",
+  "giochi contro lo stress",
+  "giochi soddisfacenti"
  ],
  "nl": [
   "offline spellen",
@@ -67,7 +98,12 @@
   "puzzelspellen",
   "offline puzzelspellen",
   "breinspellen",
-  "casual spellen"
+  "casual spellen",
+  "anti stress spellen",
+  "ontspannende spellen",
+  "ontspanningsspellen",
+  "spellen tegen stress",
+  "rustgevende spellen"
  ],
  "pl": [
   "gry offline",
@@ -77,7 +113,12 @@
   "gry logiczne",
   "gry logiczne offline",
   "gry na myślenie",
-  "gry casualowe"
+  "gry casualowe",
+  "gry antystresowe",
+  "gry relaksacyjne",
+  "gry na odstresowanie",
+  "gry uspokajające",
+  "gry satysfakcjonujące"
  ],
  "pt": [
   "jogos offline",
@@ -87,7 +128,12 @@
   "jogos de quebra-cabeça",
   "jogos de quebra-cabeça offline",
   "jogos de raciocínio",
-  "jogos casuais"
+  "jogos casuais",
+  "jogos antistress",
+  "jogos relaxantes",
+  "jogos para relaxar",
+  "jogos calmantes",
+  "jogos satisfatórios"
  ],
  "ro": [
   "jocuri offline",
@@ -97,7 +143,12 @@
   "jocuri puzzle",
   "jocuri puzzle offline",
   "jocuri de logică",
-  "jocuri casual"
+  "jocuri casual",
+  "jocuri antistres",
+  "jocuri relaxante",
+  "jocuri de relaxare",
+  "jocuri calmante",
+  "jocuri satisfăcătoare"
  ],
  "sv": [
   "offlinespel",
@@ -107,7 +158,12 @@
   "pusselspel",
   "offline pusselspel",
   "hjärnspel",
-  "casual spel"
+  "casual spel",
+  "antistress spel",
+  "avslappnande spel",
+  "avslappningsspel",
+  "lugnande spel",
+  "spel mot stress"
  ],
  "da": [
   "offline spil",
@@ -117,7 +173,12 @@
   "puslespil",
   "offline puslespil",
   "hjernespil",
-  "casual spil"
+  "casual spil",
+  "antistress spil",
+  "afslappende spil",
+  "afslapningsspil",
+  "beroligende spil",
+  "spil mod stress"
  ],
  "fi": [
   "offline pelit",
@@ -127,7 +188,12 @@
   "pulmapelit",
   "offline pulmapelit",
   "aivopelit",
-  "casual pelit"
+  "casual pelit",
+  "antistressipelit",
+  "rentouttavat pelit",
+  "rentoutuspelit",
+  "rauhoittavat pelit",
+  "stressiä lievittävät pelit"
  ],
  "el": [
   "παιχνίδια χωρίς σύνδεση",
@@ -137,7 +203,12 @@
   "παιχνίδια γρίφων",
   "παιχνίδια γρίφων χωρίς σύνδεση",
   "παιχνίδια μυαλού",
-  "χαλαρά παιχνίδια"
+  "χαλαρά παιχνίδια",
+  "αντιστρές παιχνίδια",
+  "χαλαρωτικά παιχνίδια",
+  "παιχνίδια χαλάρωσης",
+  "ήρεμα παιχνίδια",
+  "παιχνίδια κατά του άγχους"
  ],
  "hu": [
   "offline játékok",
@@ -147,7 +218,12 @@
   "kirakós játékok",
   "offline kirakós játékok",
   "agytorna játékok",
-  "casual játékok"
+  "casual játékok",
+  "stresszoldó játékok",
+  "relaxáló játékok",
+  "pihentető játékok",
+  "nyugtató játékok",
+  "antistressz játékok"
  ],
  "cs": [
   "offline hry",
@@ -157,7 +233,12 @@
   "logické hry",
   "offline logické hry",
   "hry na přemýšlení",
-  "casual hry"
+  "casual hry",
+  "antistresové hry",
+  "relaxační hry",
+  "uklidňující hry",
+  "hry na uvolnění",
+  "hry proti stresu"
  ],
  "sk": [
   "offline hry",
@@ -167,7 +248,12 @@
   "logické hry",
   "offline logické hry",
   "hry na premýšľanie",
-  "casual hry"
+  "casual hry",
+  "antistresové hry",
+  "relaxačné hry",
+  "upokojujúce hry",
+  "hry na uvoľnenie",
+  "hry proti stresu"
  ],
  "bg": [
   "офлайн игри",
@@ -177,7 +263,12 @@
   "пъзел игри",
   "офлайн пъзел игри",
   "игри за ума",
-  "казуални игри"
+  "казуални игри",
+  "антистрес игри",
+  "релаксиращи игри",
+  "игри за релакс",
+  "успокояващи игри",
+  "игри против стрес"
  ],
  "hr": [
   "offline igre",
@@ -187,7 +278,12 @@
   "igre slagalice",
   "offline igre slagalice",
   "igre za mozak",
-  "casual igre"
+  "casual igre",
+  "antistres igre",
+  "opuštajuće igre",
+  "igre za opuštanje",
+  "umirujuće igre",
+  "igre protiv stresa"
  ],
  "sl": [
   "igre brez povezave",
@@ -197,7 +293,12 @@
   "igre ugank",
   "igre ugank brez povezave",
   "igre za možgane",
-  "casual igre"
+  "casual igre",
+  "antistresne igre",
+  "sproščujoče igre",
+  "igre za sprostitev",
+  "pomirjujoče igre",
+  "igre proti stresu"
  ],
  "et": [
   "offline mängud",
@@ -207,7 +308,12 @@
   "puslemängud",
   "offline puslemängud",
   "ajumängud",
-  "casual mängud"
+  "casual mängud",
+  "stressivastased mängud",
+  "lõõgastavad mängud",
+  "lõõgastusmängud",
+  "rahustavad mängud",
+  "antistressi mängud"
  ],
  "lv": [
   "bezsaistes spēles",
@@ -217,7 +323,12 @@
   "puzles spēles",
   "bezsaistes puzles spēles",
   "smadzeņu spēles",
-  "casual spēles"
+  "casual spēles",
+  "antistresa spēles",
+  "relaksējošas spēles",
+  "relaksācijas spēles",
+  "nomierinošas spēles",
+  "spēles pret stresu"
  ],
  "lt": [
   "offline žaidimai",
@@ -227,7 +338,12 @@
   "galvosūkių žaidimai",
   "offline galvosūkių žaidimai",
   "smegenų žaidimai",
-  "casual žaidimai"
+  "casual žaidimai",
+  "antistresiniai žaidimai",
+  "atpalaiduojantys žaidimai",
+  "relaksaciniai žaidimai",
+  "raminantys žaidimai",
+  "žaidimai nuo streso"
  ],
  "local": {
   "us": {

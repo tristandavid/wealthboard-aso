@@ -125,7 +125,11 @@ def run_app(app):
 
 
 def main():
+    # Optional: ONLY_APP=pocketplaybox (or wealthboard / transly) checks just that app.
+    only = os.environ.get("ONLY_APP", "").strip().lower()
     for app in APPS:
+        if only and only != "all" and app["name"] != only:
+            continue
         run_app(app)
 
 
