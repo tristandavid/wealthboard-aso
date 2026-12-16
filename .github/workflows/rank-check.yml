@@ -23,6 +23,9 @@ jobs:
       - run: python3 check_ranks.py
         env:
           ONLY_APP: ${{ github.event.inputs.app || 'all' }}
+      - name: Keyword ideas (suggestions + difficulty)
+        run: python3 suggest_keywords.py
+        continue-on-error: true
       - name: Save results
         run: |
           git config user.name "rank-bot"
