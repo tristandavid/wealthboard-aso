@@ -6,11 +6,19 @@ suggested is a phrase people type; a lower position means more popular), then lo
 apps for each suggestion: the median number of ratings of the top 5 is the difficulty (more
 ratings = harder to beat). Writes data/keyword-ideas.csv. Free, no account needed; estimates only.
 """
-import csv, datetime, json, re, statistics, time, urllib.parse, urllib.request
+import csv, datetime, json, os, re, statistics, time, urllib.parse, urllib.request
 
-SEEDS = ["transcribe", "transcription", "speech to text", "voice to text", "dictation", "lecture",
-         "meeting transcriber", "voice recorder", "live captions", "live subtitles", "translator",
-         "offline translator", "camera translator", "audio to text", "video subtitles", "notes recorder"]
+APPS = {
+    "transly": ["transcribe", "transcription", "speech to text", "voice to text", "dictation", "lecture",
+                "meeting transcriber", "voice recorder", "live captions", "live subtitles", "translator",
+                "offline translator", "camera translator", "audio to text", "video subtitles", "notes recorder"],
+    "wealthboard": ["dividend", "dividend tracker", "dividend calendar", "portfolio tracker", "stock portfolio",
+                    "investment tracker", "TFSA", "RRSP", "Canadian stocks", "net worth tracker", "passive income",
+                    "stock tracker", "ETF tracker", "FIRE calculator", "watchlist", "capital gains"],
+    "pocketplaybox": ["offline games", "no wifi games", "games without internet", "mini games", "puzzle games",
+                      "brain games", "casual games", "relaxing games", "anti stress games", "word games",
+                      "airplane games", "satisfying games", "tap games", "one tap games", "kids offline games"],
+}
 STORES = {"US": 143441, "CA": 143455, "GB": 143444, "AU": 143460}
 
 
@@ -43,10 +51,10 @@ def difficulty(term, country):
     return (int(statistics.median(counts)) if counts else None), len(res)
 
 
-def main():
+def run(app, seeds):
     rows, seen = [], set()
     for country, store in STORES.items():
-        for seed in SEEDS:
+        for seed in seeds:
             for pos, term in enumerate(hints(seed, store)[:8], 1):
                 key = (country, term.lower())
                 if key in seen:
@@ -56,11 +64,18 @@ def main():
                 rows.append([datetime.date.today().isoformat(), country, seed, term, pos, diff if diff is not None else "", n])
                 time.sleep(0.4)
     rows.sort(key=lambda r: (r[1], r[4], r[5] if r[5] != "" else 10**9))
-    with open("data/keyword-ideas.csv", "w", newline="", encoding="utf8") as f:
+    with open(f"data/keyword-ideas-{app}.csv", "w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["date", "country", "seed", "suggestion", "suggest_position", "difficulty_median_ratings_top5", "results"])
         w.writerows(rows)
-    print(f"{len(rows)} suggestions written")
+    print(f"{app}: {len(rows)} suggestions written")
+
+
+def main():
+    only = os.environ.get("ONLY_APP", "all")
+    for app, seeds in APPS.items():
+        if only in ("all", "", app):
+            run(app, seeds)
 
 
 if __name__ == "__main__":

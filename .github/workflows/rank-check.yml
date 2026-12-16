@@ -25,6 +25,8 @@ jobs:
           ONLY_APP: ${{ github.event.inputs.app || 'all' }}
       - name: Keyword ideas (suggestions + difficulty)
         run: python3 suggest_keywords.py
+        env:
+          ONLY_APP: ${{ github.event.inputs.app || 'all' }}
         continue-on-error: true
       - name: Save results
         run: |
