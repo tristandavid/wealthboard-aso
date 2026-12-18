@@ -1,37 +1,111 @@
 name: Weekly keyword rank check
 on:
   schedule:
-    - cron: "17 13 * * 1"   # Mondays 13:17 UTC
-  workflow_dispatch:         # lets you run it by hand from the Actions tab
+    - cron: "17 13 * * 1"
+  workflow_dispatch:
     inputs:
       app:
-        description: "Which app to check"
+        description: Which app to check
         type: choice
         options: [all, pocketplaybox, wealthboard, transly]
         default: all
+      mode:
+        description: Which reports to generate
+        type: choice
+        options: [all, suggestions, ranks]
+        default: all
 permissions:
   contents: write
+concurrency:
+  group: aso-reports-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
-  check:
+  reports:
+    strategy:
+      fail-fast: false
+      matrix:
+        app: ${{ fromJSON((!inputs.app || inputs.app == 'all') && '["wealthboard","pocketplaybox","transly"]' || format('["{0}"]', inputs.app)) }}
+        report: ${{ fromJSON(inputs.mode == 'ranks' && '["ranks"]' || inputs.mode == 'suggestions' && '["apple","play"]' || '["apple","play","ranks"]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 330
+    env:
+      ONLY_APP: ${{ matrix.app }}
+      REPORT: ${{ matrix.report }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
       - run: npm install
-      - run: python3 check_ranks.py
-        env:
-          ONLY_APP: ${{ github.event.inputs.app || 'all' }}
-      - name: Keyword ideas (suggestions + difficulty)
-        run: python3 suggest_keywords.py
-        env:
-          ONLY_APP: ${{ github.event.inputs.app || 'all' }}
-        continue-on-error: true
-      - name: Save results
+        if: matrix.report != 'apple'
+      - name: Check rankings
+        if: matrix.report == 'ranks'
+        timeout-minutes: 310
+        run: python3 -u check_ranks.py
+      - name: App Store suggestions and difficulty
+        if: matrix.report == 'apple'
+        timeout-minutes: 300
+        run: |
+          python3 -u suggest_keywords.py
+          test "$(wc -l < "data/keyword-ideas-$ONLY_APP.csv")" -gt 1
+      - name: Google Play suggestions and top ten visibility
+        if: matrix.report == 'play'
+        timeout-minutes: 300
+        run: |
+          python3 -u - <<'PY'
+          import csv, datetime, json, os, subprocess, time
+          from suggest_keywords import APPS, STORES
+          from check_ranks import APPS as targets
+          app = os.environ["ONLY_APP"]
+          package = next(a["play"] for a in targets if a["name"] == app)
+          js = """
+          import play from 'google-play-scraper';
+          const [method,country,term] = process.argv.slice(1);
+          const options = {country, lang:'en', term};
+          const results = method === 'suggest' ? await play.suggest(options) :
+            (await play.search({...options,num:10})).map(a=>a.appId);
+          console.log(JSON.stringify(results));
+          """
+          def query(method, country, term):
+              for attempt in range(2):
+                  time.sleep(2 + 3*attempt)
+                  try:
+                      p = subprocess.run(['node','--input-type=module','-e',js,method,country.lower(),term],
+                          text=True, capture_output=True, check=True, timeout=20)
+                      return json.loads(p.stdout)
+                  except (subprocess.SubprocessError, ValueError) as err:
+                      print(method,country,term,type(err).__name__)
+              return []
+          seen = set()
+          with open(f'data/keyword-ideas-play-{app}.csv','w',newline='',encoding='utf8') as f:
+              w = csv.writer(f)
+              w.writerow(['date','country','seed','suggestion','suggest_position','play_rank_top10','results'])
+              for country in STORES:
+                  for seed in APPS[app]:
+                      for pos,term in enumerate(query('suggest',country,seed)[:8],1):
+                          key = country,term.casefold()
+                          if key in seen: continue
+                          seen.add(key)
+                          ids = query('search',country,term)
+                          rank = ids.index(package)+1 if package in ids else ''
+                          w.writerow([datetime.date.today(),country,seed,term,pos,rank,len(ids)])
+                      f.flush()
+                  print(country,len(seen),'cumulative suggestions')
+          if not seen: raise SystemExit('No Google Play suggestions returned')
+          PY
+      - name: Save this report independently
+        if: success() || (failure() && matrix.report == 'ranks')
         run: |
           git config user.name "rank-bot"
           git config user.email "rank-bot@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Rank check $(date -u +%F) (${{ github.event.inputs.app || 'all' }})"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "$ONLY_APP $REPORT $(date -u +%F)"
+          for attempt in {1..10}; do
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((RANDOM % 8 + 2))
+          done
+          exit 1
