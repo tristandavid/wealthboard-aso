@@ -1,0 +1,193 @@
+date,country,seed,suggestion,suggest_position,play_rank_top10,results
+2026-12-21,US,TFSA,tfsa,1,1,10
+2026-12-21,US,TFSA,tfsa app,2,1,10
+2026-12-21,US,TFSA,tfsa 2027,3,6,10
+2026-12-21,US,TFSA,equitable tfsa,4,,10
+2026-12-21,US,RRSP,rrsp,1,,10
+2026-12-21,US,RRSP,manulife rrsp,2,,10
+2026-12-21,US,RRSP,desjardins rrsp,3,,10
+2026-12-21,US,RRSP,salud responde,4,,10
+2026-12-21,US,FHSA,fhsaa all access,1,,10
+2026-12-21,US,FHSA,fhsaa,2,,10
+2026-12-21,US,FHSA,fhsaa golf,3,,10
+2026-12-21,US,FHSA,fhsaa app,4,,10
+2026-12-21,US,FHSA,fhsaa football,5,,10
+2026-12-21,US,RESP,respondent,1,,10
+2026-12-21,US,RESP,resprite,2,,10
+2026-12-21,US,RESP,unsplash,3,,10
+2026-12-21,US,RESP,unspace,4,,10
+2026-12-21,US,RESP,respawnables,5,,10
+2026-12-21,US,Roth IRA,roth ira,1,,10
+2026-12-21,US,Roth IRA,roth ira app,2,,10
+2026-12-21,US,Roth IRA,roth ira calculator,3,,10
+2026-12-21,US,Roth IRA,fidelity roth ira,4,,10
+2026-12-21,US,IRA,iracing,1,,10
+2026-12-21,US,IRA,iram,2,,10
+2026-12-21,US,IRA,ira,3,,5
+2026-12-21,US,IRA,iracing companion app,4,,10
+2026-12-21,US,IRA,iraim,5,,10
+2026-12-21,US,401k,401k app,1,,10
+2026-12-21,US,401k,401k,2,,10
+2026-12-21,US,401k,401k finder app,3,,10
+2026-12-21,US,401k,401k fidelity,4,,8
+2026-12-21,US,401k,401k finder,5,,10
+2026-12-21,US,HSA,hsa bank mobile app,1,,10
+2026-12-21,US,HSA,hsa bank,2,,10
+2026-12-21,US,HSA,hsa,3,,10
+2026-12-21,US,HSA,hsa health savings account,4,,10
+2026-12-21,US,HSA,hsa bank app,5,,9
+2026-12-21,US,tax refund calculator,tax refund calculator,1,,10
+2026-12-21,US,CRA,craigslist,1,,10
+2026-12-21,US,CRA,cracker barrel,2,,10
+2026-12-21,US,CRA,crafting and building,3,,7
+2026-12-21,US,CRA,crazy games,4,,10
+2026-12-21,US,CRA,craft world,5,,10
+2026-12-21,US,retirement calculator,retirement calculator,1,,10
+2026-12-21,US,retirement calculator,retirement calculator app,2,,10
+2026-12-21,US,retirement calculator,retirement calculator canada,3,,10
+2026-12-21,US,retirement calculator,retirement calculator india,4,,10
+2026-12-21,US,retirement calculator,retirement calculator australia,5,,10
+2026-12-21,CA,TFSA,tfsa,1,2,10
+2026-12-21,CA,TFSA,tfsa app,2,3,10
+2026-12-21,CA,TFSA,tfsa 2027,3,5,10
+2026-12-21,CA,TFSA,equitable tfsa,4,,10
+2026-12-21,CA,RRSP,rrsp,1,,10
+2026-12-21,CA,RRSP,manulife rrsp,2,,10
+2026-12-21,CA,RRSP,desjardins rrsp,3,,10
+2026-12-21,CA,RRSP,salud responde,4,,10
+2026-12-21,CA,FHSA,fhsaa all access,1,,10
+2026-12-21,CA,FHSA,fhsaa,2,,10
+2026-12-21,CA,FHSA,fhsaa app,3,,10
+2026-12-21,CA,FHSA,fhsaa golf,4,,10
+2026-12-21,CA,FHSA,fhsaa football,5,,10
+2026-12-21,CA,RESP,respirelax,1,,10
+2026-12-21,CA,RESP,respondent,2,,10
+2026-12-21,CA,RESP,resprite,3,,10
+2026-12-21,CA,RESP,unsplash,4,,10
+2026-12-21,CA,RESP,respite now,5,,10
+2026-12-21,CA,Roth IRA,roth ira,1,,10
+2026-12-21,CA,Roth IRA,roth ira app,2,,10
+2026-12-21,CA,Roth IRA,roth ira calculator,3,,10
+2026-12-21,CA,Roth IRA,fidelity roth ira,4,,10
+2026-12-21,CA,IRA,iracing,1,,10
+2026-12-21,CA,IRA,iran ip connect,2,,10
+2026-12-21,CA,IRA,iran vpn,3,,10
+2026-12-21,CA,IRA,iran ip vpn,4,,10
+2026-12-21,CA,IRA,iran ip,5,,10
+2026-12-21,CA,401k,401k,1,,10
+2026-12-21,CA,401k,401k app,2,,10
+2026-12-21,CA,401k,401k finder app,3,,10
+2026-12-21,CA,401k,401k fidelity,4,,10
+2026-12-21,CA,401k,401k finder,5,,10
+2026-12-21,CA,HSA,hsa,1,,10
+2026-12-21,CA,HSA,hsa app,2,,10
+2026-12-21,CA,HSA,hsaa,3,,10
+2026-12-21,CA,HSA,hsa bank mobile app,4,,10
+2026-12-21,CA,HSA,hsa bank,5,,10
+2026-12-21,CA,tax refund calculator,tax refund calculator,1,,10
+2026-12-21,CA,CRA,crave,1,,10
+2026-12-21,CA,CRA,crazy games,2,,10
+2026-12-21,CA,CRA,crafting and building,3,,7
+2026-12-21,CA,CRA,craigslist,4,,10
+2026-12-21,CA,CRA,crave tv app,5,,10
+2026-12-21,CA,retirement calculator,retirement calculator canada,1,,10
+2026-12-21,CA,retirement calculator,retirement calculator,2,,10
+2026-12-21,CA,retirement calculator,retirement calculator app,3,,10
+2026-12-21,CA,retirement calculator,retirement calculator india,4,,10
+2026-12-21,CA,retirement calculator,retirement calculator australia,5,,10
+2026-12-21,GB,TFSA,tfsa,1,1,10
+2026-12-21,GB,TFSA,tfsa app,2,1,10
+2026-12-21,GB,TFSA,tfsa 2027,3,4,10
+2026-12-21,GB,TFSA,equitable tfsa,4,,10
+2026-12-21,GB,RRSP,rrsp,1,,10
+2026-12-21,GB,RRSP,manulife rrsp,2,,10
+2026-12-21,GB,RRSP,desjardins rrsp,3,,10
+2026-12-21,GB,RRSP,salud responde,4,,10
+2026-12-21,GB,FHSA,fhsaa all access,1,,10
+2026-12-21,GB,FHSA,fhsaa,2,,10
+2026-12-21,GB,FHSA,fhsaa app,3,,10
+2026-12-21,GB,FHSA,fhsaa golf,4,,10
+2026-12-21,GB,FHSA,fhsaa football,5,,10
+2026-12-21,GB,RESP,respondent,1,,10
+2026-12-21,GB,RESP,responder,2,,10
+2026-12-21,GB,RESP,unsplash,3,,10
+2026-12-21,GB,RESP,resprite,4,,10
+2026-12-21,GB,RESP,response by doro,5,,10
+2026-12-21,GB,Roth IRA,roth ira,1,,10
+2026-12-21,GB,Roth IRA,roth ira app,2,,10
+2026-12-21,GB,Roth IRA,roth ira calculator,3,,10
+2026-12-21,GB,Roth IRA,fidelity roth ira,4,,10
+2026-12-21,GB,IRA,iracing,1,,10
+2026-12-21,GB,IRA,iran ip connect,2,,10
+2026-12-21,GB,IRA,iran vpn,3,,10
+2026-12-21,GB,IRA,iran ip vpn,4,,10
+2026-12-21,GB,IRA,irata techconnect app,5,,10
+2026-12-21,GB,401k,401k,1,,10
+2026-12-21,GB,401k,401k app,2,,10
+2026-12-21,GB,401k,401k finder app,3,,10
+2026-12-21,GB,401k,401k fidelity,4,,10
+2026-12-21,GB,401k,401k finder,5,,10
+2026-12-21,GB,HSA,hsa bank mobile app,1,,10
+2026-12-21,GB,HSA,h samuel,2,,10
+2026-12-21,GB,HSA,hsa,3,,10
+2026-12-21,GB,HSA,hsa bank,4,,10
+2026-12-21,GB,HSA,hsa health savings account,5,,10
+2026-12-21,GB,tax refund calculator,tax refund calculator,1,,10
+2026-12-21,GB,CRA,crafting and building,1,,7
+2026-12-21,GB,CRA,crazy games,2,,10
+2026-12-21,GB,CRA,craft world,3,,10
+2026-12-21,GB,CRA,craftsman,4,,10
+2026-12-21,GB,CRA,craft,5,,10
+2026-12-21,GB,retirement calculator,retirement calculator,1,,10
+2026-12-21,GB,retirement calculator,retirement calculator app,2,,10
+2026-12-21,GB,retirement calculator,retirement calculator canada,3,,10
+2026-12-21,GB,retirement calculator,retirement calculator india,4,,10
+2026-12-21,GB,retirement calculator,retirement calculator australia,5,,10
+2026-12-21,AU,TFSA,tfsa,1,1,10
+2026-12-21,AU,TFSA,tfsa app,2,1,10
+2026-12-21,AU,TFSA,tfsa 2027,3,4,10
+2026-12-21,AU,TFSA,equitable tfsa,4,,10
+2026-12-21,AU,RRSP,rrsp,1,,10
+2026-12-21,AU,RRSP,manulife rrsp,2,,10
+2026-12-21,AU,RRSP,desjardins rrsp,3,,10
+2026-12-21,AU,RRSP,salud responde,4,,10
+2026-12-21,AU,FHSA,fhsaa all access,1,,10
+2026-12-21,AU,FHSA,fhsaa,2,,10
+2026-12-21,AU,FHSA,fhsaa app,3,,10
+2026-12-21,AU,FHSA,fhsaa golf,4,,10
+2026-12-21,AU,FHSA,fhsaa football,5,,10
+2026-12-21,AU,RESP,responder,1,,10
+2026-12-21,AU,RESP,resprite,2,,10
+2026-12-21,AU,RESP,respondent,3,,10
+2026-12-21,AU,RESP,respond 52,4,,10
+2026-12-21,AU,RESP,respiratory rate counter,5,,10
+2026-12-21,AU,Roth IRA,roth ira,1,,10
+2026-12-21,AU,Roth IRA,roth ira app,2,,10
+2026-12-21,AU,Roth IRA,roth ira calculator,3,,10
+2026-12-21,AU,Roth IRA,fidelity roth ira,4,,10
+2026-12-21,AU,IRA,iracing,1,,10
+2026-12-21,AU,IRA,iran ip connect,2,,10
+2026-12-21,AU,IRA,iran vpn,3,,10
+2026-12-21,AU,IRA,iran ip,4,,10
+2026-12-21,AU,IRA,iran ip vpn,5,,10
+2026-12-21,AU,401k,401k app,1,,10
+2026-12-21,AU,401k,401k,2,,10
+2026-12-21,AU,401k,401k finder app,3,,10
+2026-12-21,AU,401k,401k fidelity,4,,10
+2026-12-21,AU,401k,401k finder,5,,10
+2026-12-21,AU,HSA,shazam,1,,10
+2026-12-21,AU,HSA,share,2,,10
+2026-12-21,AU,HSA,sharepoint,3,,10
+2026-12-21,AU,HSA,shadow fight,4,,10
+2026-12-21,AU,HSA,sharetea,5,,10
+2026-12-21,AU,tax refund calculator,tax refund calculator,1,,10
+2026-12-21,AU,CRA,crazy games,1,,10
+2026-12-21,AU,CRA,crafting and building,2,,7
+2026-12-21,AU,CRA,craft world,3,,10
+2026-12-21,AU,CRA,craft,4,,10
+2026-12-21,AU,CRA,crash bandicoot,5,,10
+2026-12-21,AU,retirement calculator,retirement calculator,1,,10
+2026-12-21,AU,retirement calculator,retirement calculator australia,2,,10
+2026-12-21,AU,retirement calculator,retirement calculator app,3,,10
+2026-12-21,AU,retirement calculator,retirement calculator canada,4,,10
+2026-12-21,AU,retirement calculator,retirement calculator india,5,,10
