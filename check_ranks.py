@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Weekly keyword rank check for WealthBoard, Transly Pocket and Pocket Playbox in the US, Canada and the EU storefronts.
+"""Weekly keyword rank check for WealthBoard, Transly Pocket, Pocket Playbox and Contribution Room in the US, Canada and the
+EU storefronts. An app can list its own "countries" (country -> extra languages) to check fewer storefronts.
 
 Each country is searched with the English terms plus the terms in its local language(s)
 (keywords-<app>.json). The Canada-only terms (TFSA, RRSP, Canadian stocks) are searched only
@@ -31,6 +32,11 @@ APPS = [
     {"name": "pocketplaybox", "keywords": "keywords-pocketplaybox.json", "out": "data/ranks-pocketplaybox.csv",
      "ios": {"id": 6836146177}, "play": "com.wealthboardapps.pocketplaybox",
      "canada_only": set()},
+    # Canadian and US accounts only, so just the two stores that matter: French in Canada, Spanish in the US.
+    {"name": "contributionroom", "keywords": "keywords-contributionroom.json", "out": "data/ranks-contributionroom.csv",
+     "ios": {"id": 6819131319}, "play": "com.contributionroom.app",
+     "countries": {"us": ["es"], "ca": ["fr-ca"]},
+     "canada_only": {"TFSA", "TFSA tracker", "TFSA calculator", "RRSP", "RRSP tracker", "FHSA", "RESP", "CRA"}},
 ]
 IOS_DELAY = 3.5                   # seconds between iTunes calls (Apple allows roughly 20 a minute)
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,12 +47,12 @@ def load_terms(app):
         return json.load(f)
 
 
-def jobs_for(country, terms, canada_only=frozenset()):
-    """[(lang, [terms])] for one country."""
+def jobs_for(country, terms, canada_only=frozenset(), langs=None):
+    """[(lang, [terms])] for one country. `langs` overrides COUNTRY_LANGS[country]."""
     jobs = []
     english = terms["en"] if country == "ca" else [t for t in terms["en"] if t not in canada_only]
     jobs.append(("en", english))
-    for lang in COUNTRY_LANGS[country]:
+    for lang in (COUNTRY_LANGS[country] if langs is None else langs):
         jobs.append((lang, terms[lang]))
     # "local" = terms searched only in one country (stock indexes, local market names).
     # The "eu" entry applies to every country except the US and Canada.
@@ -106,8 +112,9 @@ def run_app(app):
         w = csv.writer(f)
         if new_file:
             w.writerow(["date", "country", "language", "keyword", "ios_rank", "android_rank"])
-        for country in COUNTRY_LANGS:
-            for lang, batch in jobs_for(country, terms, app["canada_only"]):
+        countries = app.get("countries", COUNTRY_LANGS)
+        for country in countries:
+            for lang, batch in jobs_for(country, terms, app["canada_only"], countries[country]):
                 try:
                     play = play_ranks(country, lang, app["play"], batch)
                 except Exception as e:  # keep the iOS results even if Play fails
@@ -125,7 +132,7 @@ def run_app(app):
 
 
 def main():
-    # Optional: ONLY_APP=pocketplaybox (or wealthboard / transly) checks just that app.
+    # Optional: ONLY_APP=pocketplaybox (or wealthboard / transly / contributionroom) checks just that app.
     only = os.environ.get("ONLY_APP", "").strip().lower()
     for app in APPS:
         if only and only != "all" and app["name"] != only:
