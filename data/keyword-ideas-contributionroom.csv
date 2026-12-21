@@ -1,5 +1,7 @@
 date,country,seed,suggestion,suggest_position,difficulty_median_ratings_top5,results
 2026-12-21,AU,401k,401k: your retirement guide,1,0,10
+2026-12-21,AU,retirement calculator,"retirement calculator, planner",1,0,10
+2026-12-21,AU,HSA,hsapss,1,1,7
 2026-12-21,AU,retirement savings,compoundiq: retirement savings,1,10,10
 2026-12-21,AU,RESP,respiratory rate counter,1,12,10
 2026-12-21,AU,Roth IRA,roth ira calculator,1,12,9
@@ -8,190 +10,188 @@ date,country,seed,suggestion,suggest_position,difficulty_median_ratings_top5,res
 2026-12-21,AU,contribution room,contribution room: tfsa &amp; ira,1,625,10
 2026-12-21,AU,FHSA,fhsaa golf,1,4073,9
 2026-12-21,AU,CRA,crazy games,1,19112,9
-2026-12-21,AU,HSA,hsapss,1,,0
-2026-12-21,AU,retirement calculator,"retirement calculator, planner",1,,0
 2026-12-21,AU,HSA,hsa bank,2,0,6
 2026-12-21,AU,RESP,responder,2,2,10
 2026-12-21,AU,IRA,iran ip vpn,2,2,10
 2026-12-21,AU,retirement calculator,retirement calculator tracker,2,4,10
 2026-12-21,AU,401k,401k retirement calculator,2,15,10
+2026-12-21,AU,retirement savings,readysave® retirement savings,2,15,9
 2026-12-21,AU,tax refund calculator,tax refund calculator - tax free,2,58,9
-2026-12-21,AU,retirement savings,readysave® retirement savings,2,,0
-2026-12-21,AU,CRA,crazytel,2,,0
+2026-12-21,AU,CRA,craft,2,3620,9
+2026-12-21,AU,RESP,response electricians,3,0,8
 2026-12-21,AU,tax refund calculator,tax refund calculator,3,0,9
 2026-12-21,AU,retirement calculator,retirement calculator.,3,0,10
-2026-12-21,AU,401k,bankplus 401k,3,308,8
-2026-12-21,AU,CRA,craft,3,3620,9
-2026-12-21,AU,RESP,response electricians,3,,0
-2026-12-21,AU,IRA,iraqi cinema السينما العراقية,3,,0
-2026-12-21,AU,HSA,hsauthenticator,3,,0
+2026-12-21,AU,401k,bankplus 401k,3,1,8
+2026-12-21,AU,IRA,irata techconnect,3,2,9
+2026-12-21,AU,CRA,crazytel,3,25,6
+2026-12-21,AU,HSA,hsauthenticator,3,2747,10
 2026-12-21,AU,RESP,resp rate counter,4,3,10
+2026-12-21,AU,IRA,iraqi cinema السينما العراقية,4,3,10
 2026-12-21,AU,retirement calculator,retirement calculator: coastiq,4,18,10
 2026-12-21,AU,401k,insperity 401k,4,29,8
-2026-12-21,AU,CRA,craigie leisure centre,4,88,10
-2026-12-21,AU,IRA,irata techconnect,4,,0
-2026-12-21,AU,HSA,hsa-800.pro10,4,,0
+2026-12-21,AU,HSA,hsa-800.pro10,4,176,9
+2026-12-21,AU,CRA,crab,4,254,10
 2026-12-21,AU,HSA,hsa,5,0,8
-2026-12-21,AU,RESP,respond.io,5,1631,8
-2026-12-21,AU,401k,portfolio monitor - personal 401k finances tracker,5,3155,10
-2026-12-21,AU,IRA,irar,5,,0
-2026-12-21,AU,CRA,crab,5,,0
+2026-12-21,AU,RESP,respira,5,11,10
+2026-12-21,AU,CRA,craigie leisure centre,5,244,10
+2026-12-21,AU,401k,portfolio monitor - personal 401k finances tracker,5,645,10
+2026-12-21,AU,IRA,irar,5,861,10
+2026-12-21,AU,IRA,iran ip connect,6,2,10
 2026-12-21,AU,retirement calculator,best retirement calculator,6,18,10
 2026-12-21,AU,HSA,hsa sports,6,95,9
 2026-12-21,AU,RESP,respirelax+,6,248,9
-2026-12-21,AU,IRA,iran ip connect,6,,0
 2026-12-21,AU,CRA,crazyphone,6,,0
+2026-12-21,AU,RESP,respark,7,0,9
 2026-12-21,AU,retirement calculator,easy retirement calculator,7,0,10
 2026-12-21,AU,CRA,crash flight sim,7,18,10
+2026-12-21,AU,IRA,iran vpn,7,39,10
 2026-12-21,AU,HSA,hsa-120,7,131,8
-2026-12-21,AU,RESP,respiree mobile,7,2264,8
-2026-12-21,AU,IRA,iran vpn,7,,0
 2026-12-21,AU,HSA,hsa-dsp.31.pro,8,0,10
 2026-12-21,AU,IRA,iracing companion,8,3,10
 2026-12-21,AU,retirement calculator,ffcalc - retirement calculator,8,18,10
+2026-12-21,AU,RESP,respond.io,8,569,8
 2026-12-21,AU,CRA,crazy popcorn,8,1021,9
-2026-12-21,AU,RESP,respark,8,,0
 2026-12-21,CA,401k,401k: your retirement guide,1,0,9
+2026-12-21,CA,tax refund calculator,tax refund calculator - tax free,1,0,9
 2026-12-21,CA,FHSA,fhsa,1,1,8
 2026-12-21,CA,retirement calculator,retirement calculator canada,1,1,10
 2026-12-21,CA,IRA,iracing,1,34,9
-2026-12-21,CA,Roth IRA,roth ira calculator,1,39,9
+2026-12-21,CA,retirement savings,compoundiq: retirement savings,1,39,9
 2026-12-21,CA,HSA,my hsa,1,126,9
+2026-12-21,CA,RESP,respirelax,1,404,9
 2026-12-21,CA,contribution room,contribution room: tfsa &amp; ira,1,1508,10
 2026-12-21,CA,RRSP,manulife rrsp,1,4872,9
 2026-12-21,CA,TFSA,wealthsimple tfsa,1,8799,8
-2026-12-21,CA,RESP,respirelax,1,,0
-2026-12-21,CA,retirement savings,compoundiq: retirement savings,1,,0
-2026-12-21,CA,tax refund calculator,tax refund calculator - tax free,1,,0
-2026-12-21,CA,CRA,crave tv,1,,0
+2026-12-21,CA,CRA,crave tv,1,331643,10
+2026-12-21,CA,Roth IRA,roth ira calculator,1,,0
+2026-12-21,CA,tax refund calculator,tax refund calculator,2,0,9
+2026-12-21,CA,retirement calculator,retirement calculator,2,0,10
+2026-12-21,CA,IRA,iran ip vpn,2,3,10
 2026-12-21,CA,HSA,hsaa,2,4,5
+2026-12-21,CA,retirement savings,readysave® retirement savings,2,36,10
 2026-12-21,CA,401k,401k retirement calculator,2,63,10
 2026-12-21,CA,RESP,respire relax,2,255,9
 2026-12-21,CA,FHSA,fhsaa golf,2,4967,9
 2026-12-21,CA,TFSA,tfsa,2,8253,10
 2026-12-21,CA,RRSP,canada life rrsp,2,62737,10
 2026-12-21,CA,CRA,crave,2,381915,10
-2026-12-21,CA,IRA,iran ip vpn,2,,0
-2026-12-21,CA,retirement savings,readysave® retirement savings,2,,0
-2026-12-21,CA,tax refund calculator,tax refund calculator,2,,0
-2026-12-21,CA,retirement calculator,retirement calculator,2,,0
+2026-12-21,CA,401k,1st 401k,3,0,10
+2026-12-21,CA,retirement calculator,"retirement calculator, planner",3,0,10
 2026-12-21,CA,HSA,hsa,3,2,10
+2026-12-21,CA,FHSA,harmony - fhsa home saver,3,57,9
 2026-12-21,CA,IRA,iran international,3,104,10
 2026-12-21,CA,RESP,respire,3,184,9
-2026-12-21,CA,RRSP,desjardins rrsp,3,389,7
+2026-12-21,CA,RRSP,desjardins rrsp,3,1522,4
 2026-12-21,CA,CRA,crazy games,3,32251,9
 2026-12-21,CA,TFSA,tfsa-app,3,130286,10
-2026-12-21,CA,FHSA,harmony - fhsa home saver,3,,0
-2026-12-21,CA,401k,1st 401k,3,,0
-2026-12-21,CA,retirement calculator,"retirement calculator, planner",3,,0
+2026-12-21,CA,HSA,hsapss,4,0,10
 2026-12-21,CA,retirement calculator,retirement calculator.,4,0,10
 2026-12-21,CA,IRA,iran ip connect,4,3,10
-2026-12-21,CA,TFSA,tfsa can,4,6,9
-2026-12-21,CA,RRSP,ccb &amp; rrsp optimizer,4,127,10
+2026-12-21,CA,TFSA,tfsa can,4,6,8
+2026-12-21,CA,RRSP,ccb &amp; rrsp optimizer,4,14,8
 2026-12-21,CA,RESP,respire relax plus,4,184,9
 2026-12-21,CA,401k,bankplus 401k,4,1508,10
-2026-12-21,CA,HSA,hsapss,4,,0
-2026-12-21,CA,CRA,craigslist,4,,0
+2026-12-21,CA,CRA,craigslist,4,25110,10
+2026-12-21,CA,IRA,irata techconnect,5,0,10
 2026-12-21,CA,HSA,hsag llc,5,0,9
+2026-12-21,CA,TFSA,tfsa room,5,1,9
 2026-12-21,CA,RRSP,retirement calculator: rrsp,5,3,10
 2026-12-21,CA,RESP,respite now,5,7,10
-2026-12-21,CA,IRA,iraqi cinema السينما العراقية,5,9,10
 2026-12-21,CA,retirement calculator,retirement calculator tracker,5,39,10
 2026-12-21,CA,401k,capital group rkdirect 401k,5,341,7
 2026-12-21,CA,CRA,crave canada,5,331643,10
-2026-12-21,CA,TFSA,tfsa room,5,,0
+2026-12-21,CA,HSA,hsa bank,6,2,8
+2026-12-21,CA,IRA,iraqi cinema السينما العراقية,6,9,10
 2026-12-21,CA,retirement calculator,retirement calculator &amp; fire,6,39,8
 2026-12-21,CA,401k,insperity 401k,6,75,9
 2026-12-21,CA,CRA,cravyz: restaurant deals,6,155,10
 2026-12-21,CA,RESP,respondent,6,398,9
-2026-12-21,CA,IRA,irar,6,2663,8
-2026-12-21,CA,HSA,hsa bank,6,,0
-2026-12-21,CA,IRA,irata techconnect,7,0,10
-2026-12-21,CA,CRA,cravyz,7,5,6
+2026-12-21,CA,RESP,responder rn,7,6,9
 2026-12-21,CA,retirement calculator,retirement calculator: coastiq,7,39,9
 2026-12-21,CA,401k,invisor 401k,7,183,10
+2026-12-21,CA,TFSA,room tracker: tfsa rrsp fhsa,7,195,10
 2026-12-21,CA,HSA,hsauthenticator,7,818,10
-2026-12-21,CA,TFSA,room tracker: tfsa rrsp fhsa,7,,0
-2026-12-21,CA,RESP,resprite,7,,0
+2026-12-21,CA,IRA,irar,7,2663,8
+2026-12-21,CA,CRA,cravyz,7,,0
+2026-12-21,CA,HSA,hsa-dsp.pro,8,1,10
 2026-12-21,CA,CRA,cra,8,5,8
-2026-12-21,CA,RESP,responder rn,8,6,9
-2026-12-21,CA,HSA,hsa-dsp.pro,8,126,10
+2026-12-21,CA,IRA,iranianpersonals dating,8,80,10
 2026-12-21,CA,TFSA,savings room: tfsa &amp; rrsp,8,1562,10
+2026-12-21,CA,401k,mvp 401k benefits,8,2301,10
 2026-12-21,CA,RRSP,simulrrsp: rrsp tax calculator,8,2833,8
-2026-12-21,CA,IRA,iranianpersonals dating,8,,0
-2026-12-21,CA,401k,mvp 401k benefits,8,,0
-2026-12-21,GB,FHSA,fhsaa all-access,1,0,8
+2026-12-21,CA,RESP,respondus lockdown browser,8,18771,10
+2026-12-21,GB,RRSP,ccb &amp; rrsp optimizer,1,0,6
+2026-12-21,GB,FHSA,fhsaa all-access,1,0,9
 2026-12-21,GB,401k,401k: your retirement guide,1,1,10
-2026-12-21,GB,HSA,hsadd ltd,1,2,10
+2026-12-21,GB,HSA,hsadd ltd,1,3,10
+2026-12-21,GB,retirement calculator,retirement calculator,1,5,10
+2026-12-21,GB,IRA,iranian personals,1,27,10
 2026-12-21,GB,RESP,respi-rate,1,39,10
 2026-12-21,GB,tax refund calculator,tourist tax refund calculator,1,91,10
 2026-12-21,GB,retirement savings,readysave® retirement savings,1,2633,10
 2026-12-21,GB,Roth IRA,roth ira,1,3046,9
-2026-12-21,GB,RRSP,ccb &amp; rrsp optimizer,1,,0
-2026-12-21,GB,IRA,iranian personals,1,,0
-2026-12-21,GB,CRA,crazy games,1,,0
-2026-12-21,GB,retirement calculator,retirement calculator,1,,0
+2026-12-21,GB,CRA,crazy games,1,13607,10
+2026-12-21,GB,tax refund calculator,tax refund calculator - tax free,2,0,9
 2026-12-21,GB,HSA,hsag llc,2,3,7
 2026-12-21,GB,retirement calculator,"retirement calculator, planner",2,3,10
 2026-12-21,GB,RESP,responder,2,5,10
 2026-12-21,GB,Roth IRA,roth ira calculator,2,9,8
 2026-12-21,GB,401k,401k retirement calculator,2,9,10
-2026-12-21,GB,RRSP,simulrrsp: rrsp tax calculator,2,316,9
+2026-12-21,GB,IRA,iracing,2,72,10
+2026-12-21,GB,RRSP,simulrrsp: rrsp tax calculator,2,316,10
 2026-12-21,GB,FHSA,fhsaa golf,2,10338,9
-2026-12-21,GB,IRA,iracing,2,,0
-2026-12-21,GB,tax refund calculator,tax refund calculator - tax free,2,,0
-2026-12-21,GB,CRA,crazy kick,2,,0
+2026-12-21,GB,CRA,crazy kick,2,91960,10
 2026-12-21,GB,IRA,iran ip connect,3,0,10
 2026-12-21,GB,tax refund calculator,tax refund calculator,3,0,9
 2026-12-21,GB,retirement calculator,retirement calculator.,3,0,10
+2026-12-21,GB,HSA,hsa bank,3,1,6
 2026-12-21,GB,RESP,respirelax,3,21,9
-2026-12-21,GB,CRA,crambord,3,32,10
 2026-12-21,GB,401k,bankplus 401k,3,6564,10
-2026-12-21,GB,HSA,hsa bank,3,,0
+2026-12-21,GB,CRA,craft,3,7748,10
+2026-12-21,GB,HSA,hsapss,4,3,8
+2026-12-21,GB,CRA,crambord,4,32,10
+2026-12-21,GB,IRA,iran vpn,4,142,10
+2026-12-21,GB,retirement calculator,retirement calculator tracker,4,885,10
 2026-12-21,GB,RESP,respond.io,4,6947,8
-2026-12-21,GB,CRA,craft,4,7748,10
 2026-12-21,GB,401k,insperity 401k,4,11011,9
-2026-12-21,GB,IRA,iran vpn,4,,0
-2026-12-21,GB,HSA,hsapss,4,,0
-2026-12-21,GB,retirement calculator,retirement calculator tracker,4,,0
+2026-12-21,GB,HSA,hsa health and safety test,5,0,8
+2026-12-21,GB,RESP,respled,5,1,5
 2026-12-21,GB,CRA,crayo.ai,5,510,9
 2026-12-21,GB,retirement calculator,retirement calculator: coastiq,5,880,9
 2026-12-21,GB,IRA,iraqi airways,5,2771,10
 2026-12-21,GB,401k,portfolio monitor - personal 401k finances tracker,5,3454,10
-2026-12-21,GB,RESP,respled,5,,0
-2026-12-21,GB,HSA,hsa health and safety test,5,,0
-2026-12-21,GB,RESP,resp rate counter,6,5,10
+2026-12-21,GB,RESP,response by doro,6,7,10
 2026-12-21,GB,401k,solo 401k calculator,6,9,10
+2026-12-21,GB,retirement calculator,retirement calculator: horizon,6,9,9
+2026-12-21,GB,IRA,iraqi cinema السينما العراقية,6,26,10
 2026-12-21,GB,CRA,crash flight sim,6,121,10
 2026-12-21,GB,HSA,hsa site safety exam prep,6,162,9
-2026-12-21,GB,IRA,iraqi cinema السينما العراقية,6,,0
-2026-12-21,GB,retirement calculator,retirement calculator: horizon,6,,0
-2026-12-21,GB,HSA,hsa learning,7,0,10
 2026-12-21,GB,IRA,iran ip vpn,7,2,10
-2026-12-21,GB,RESP,response by doro,7,7,10
+2026-12-21,GB,RESP,resp rate counter,7,5,10
+2026-12-21,GB,HSA,hsa learning,7,16,10
 2026-12-21,GB,retirement calculator,retirement calculator &amp; fire,7,885,9
 2026-12-21,GB,CRA,crash bandicoot,7,66142,9
 2026-12-21,GB,HSA,hsa-dsp.pro,8,0,10
+2026-12-21,GB,IRA,iran ip,8,2,10
 2026-12-21,GB,RESP,respiratory rate counter,8,39,9
-2026-12-21,GB,IRA,irar,8,2712,8
-2026-12-21,GB,CRA,crazy golf,8,,0
+2026-12-21,GB,CRA,crazy golf,8,10338,9
 2026-12-21,US,tax refund calculator,tax refund calculator,1,1,9
 2026-12-21,US,retirement calculator,retirement calculator with countdown,1,17,10
 2026-12-21,US,FHSA,fhsaa,1,114,9
+2026-12-21,US,TFSA,tfsa can,1,188,7
 2026-12-21,US,IRA,iraqi cinema,1,443,9
-2026-12-21,US,TFSA,tfsa can,1,542,7
 2026-12-21,US,HSA,hsa bank,1,7860,9
 2026-12-21,US,401k,fidelity 401k,1,29994,10
-2026-12-21,US,retirement savings,readysave® retirement savings,1,31298,9
-2026-12-21,US,contribution room,contribution room: tfsa &amp; ira,1,76129,10
 2026-12-21,US,RESP,respondent,1,87843,10
+2026-12-21,US,contribution room,contribution room: tfsa &amp; ira,1,177707,10
 2026-12-21,US,RRSP,人人视频,1,501996,7
 2026-12-21,US,Roth IRA,roth ira,1,1211176,10
 2026-12-21,US,CRA,craigslist,1,2195976,9
-2026-12-21,US,TFSA,tfsa,2,0,8
-2026-12-21,US,retirement calculator,retirement calculator free,2,3,10
-2026-12-21,US,RRSP,ccb &amp; rrsp optimizer,2,4,8
+2026-12-21,US,retirement savings,readysave® retirement savings,1,,0
+2026-12-21,US,TFSA,tfsa,2,0,9
+2026-12-21,US,RRSP,ccb &amp; rrsp optimizer,2,4,10
 2026-12-21,US,RESP,responderapp,2,25,10
+2026-12-21,US,retirement calculator,retirement calculator free,2,411,10
 2026-12-21,US,IRA,iracing,2,915,9
 2026-12-21,US,HSA,hsa mobile app,2,14757,10
 2026-12-21,US,FHSA,fhsaa all-access,2,20237,10
@@ -205,25 +205,25 @@ date,country,seed,suggestion,suggest_position,difficulty_median_ratings_top5,res
 2026-12-21,US,retirement calculator,retirement calculator,3,8,10
 2026-12-21,US,FHSA,fhsaa golf,3,66,9
 2026-12-21,US,Roth IRA,roth ira calculator,3,300,10
-2026-12-21,US,RESP,response lens: pte exam prep,3,584,10
+2026-12-21,US,RESP,response lens: pte exam prep,3,584,9
 2026-12-21,US,HSA,hsa store,3,969,10
 2026-12-21,US,401k,401k finder,3,22283,10
 2026-12-21,US,retirement savings,dyno – your retirement savings,3,39512,9
-2026-12-21,US,CRA,crazy games,3,,0
+2026-12-21,US,CRA,crazy games,3,105027,10
 2026-12-21,US,RESP,respond.io,4,18,8
-2026-12-21,US,HSA,hsabank.com,4,2414,10
 2026-12-21,US,CRA,craps,4,3496,10
 2026-12-21,US,TFSA,room tracker: tfsa rrsp fhsa,4,4243,9
 2026-12-21,US,IRA,irar,4,5716,10
-2026-12-21,US,tax refund calculator,tax refund calculator・travel,4,9681,7
+2026-12-21,US,retirement calculator,military retirement calculator,4,6079,10
+2026-12-21,US,tax refund calculator,tax refund calculator・travel,4,9681,8
+2026-12-21,US,HSA,hsa account,4,29994,10
 2026-12-21,US,FHSA,harmony - fhsa home saver,4,30901,10
 2026-12-21,US,401k,principal 401k,4,244163,10
 2026-12-21,US,Roth IRA,vanguard roth ira,4,962199,10
-2026-12-21,US,retirement calculator,military retirement calculator,4,,0
-2026-12-21,US,retirement calculator,"retirement calculator, planner",5,307,10
+2026-12-21,US,retirement calculator,"retirement calculator, planner",5,411,10
 2026-12-21,US,IRA,iraqi bazzar,5,449,10
+2026-12-21,US,HSA,hsabank.com,5,2414,10
 2026-12-21,US,tax refund calculator,japan tax refund calculator,5,20565,8
-2026-12-21,US,HSA,hsa account,5,29994,10
 2026-12-21,US,CRA,craftsman,5,31546,9
 2026-12-21,US,401k,401k merril lynch,5,130813,10
 2026-12-21,US,RESP,respawnables,5,136325,10
@@ -231,19 +231,19 @@ date,country,seed,suggestion,suggest_position,difficulty_median_ratings_top5,res
 2026-12-21,US,retirement calculator,retirement calculator.,6,3,10
 2026-12-21,US,IRA,iran ip vpn,6,9,10
 2026-12-21,US,401k,401kgo,6,32,10
-2026-12-21,US,RESP,resprite,6,1533,10
+2026-12-21,US,RESP,resprite,6,432,10
+2026-12-21,US,CRA,crate and barrel,6,10484,10
 2026-12-21,US,HSA,hsa,6,14757,10
 2026-12-21,US,Roth IRA,halfmore: roth ira for child,6,311857,10
-2026-12-21,US,CRA,craft,6,,0
-2026-12-21,US,401k,401k calculator,7,1592,10
 2026-12-21,US,RESP,respirelax+,7,1867,10
-2026-12-21,US,HSA,hsa central,7,14757,9
+2026-12-21,US,retirement calculator,retirement calculator: coastiq,7,13845,9
+2026-12-21,US,401k,empower 401k,7,29332,8
 2026-12-21,US,IRA,iraqi airways,7,32166,10
-2026-12-21,US,CRA,crate and barrel,7,,0
-2026-12-21,US,retirement calculator,retirement calculator: coastiq,7,,0
+2026-12-21,US,CRA,craft,7,34294,9
+2026-12-21,US,HSA,hsa central,7,,0
 2026-12-21,US,IRA,iran vpn,8,9,10
 2026-12-21,US,RESP,respected roots,8,280,10
+2026-12-21,US,401k,401k calculator,8,1592,10
 2026-12-21,US,HSA,hsab pay,8,3673,9
 2026-12-21,US,retirement calculator,retirement calculator tracker,8,14050,9
-2026-12-21,US,401k,401k.com,8,29332,10
-2026-12-21,US,CRA,"cracker barrel old country store, inc.",8,,0
+2026-12-21,US,CRA,"cracker barrel old country store, inc.",8,33242,9
