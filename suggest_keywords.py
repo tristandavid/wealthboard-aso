@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keyword ideas with a rough popularity and difficulty signal, for Transly Pocket (English storefronts).
+"""Keyword ideas with a rough popularity and difficulty signal, for each app in APPS (English storefronts).
 
 For each seed word it asks the App Store search box for autocomplete suggestions (a phrase that is
 suggested is a phrase people type; a lower position means more popular), then looks at the top 10
@@ -18,6 +18,9 @@ APPS = {
     "pocketplaybox": ["offline games", "no wifi games", "games without internet", "mini games", "puzzle games",
                       "brain games", "casual games", "relaxing games", "anti stress games", "word games",
                       "airplane games", "satisfying games", "tap games", "one tap games", "kids offline games"],
+    "contributionroom": ["contribution room", "contribution limit", "TFSA", "RRSP", "FHSA", "RESP", "Roth IRA", "IRA",
+                         "401k", "HSA", "retirement savings", "over contribution", "catch-up contribution",
+                         "tax refund calculator", "CRA", "retirement calculator"],
 }
 STORES = {"US": 143441, "CA": 143455, "GB": 143444, "AU": 143460}
 

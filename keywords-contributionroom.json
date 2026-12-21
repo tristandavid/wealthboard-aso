@@ -1,0 +1,44 @@
+{
+ "en": [
+  "contribution room",
+  "contribution limit",
+  "TFSA",
+  "TFSA tracker",
+  "TFSA calculator",
+  "RRSP",
+  "RRSP tracker",
+  "FHSA",
+  "RESP",
+  "Roth IRA",
+  "IRA tracker",
+  "401k",
+  "401k calculator",
+  "HSA",
+  "HSA tracker",
+  "retirement savings tracker",
+  "over contribution",
+  "catch-up contribution",
+  "CRA",
+  "tax refund calculator"
+ ],
+ "fr-ca": [
+  "CELI",
+  "REER",
+  "CELIAPP",
+  "REEE",
+  "droits de cotisation",
+  "plafond de cotisation",
+  "cotisation REER",
+  "calculateur CELI"
+ ],
+ "es": [
+  "Roth IRA",
+  "401k",
+  "límite de aportación",
+  "jubilación",
+  "cuenta de retiro",
+  "ahorro para la jubilación",
+  "HSA",
+  "IRA"
+ ]
+}

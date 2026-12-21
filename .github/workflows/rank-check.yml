@@ -7,7 +7,7 @@ on:
       app:
         description: Which app to check
         type: choice
-        options: [all, pocketplaybox, wealthboard, transly]
+        options: [all, pocketplaybox, wealthboard, transly, contributionroom]
         default: all
       mode:
         description: Which reports to generate
@@ -24,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: ${{ fromJSON((!inputs.app || inputs.app == 'all') && '["wealthboard","pocketplaybox","transly"]' || format('["{0}"]', inputs.app)) }}
+        app: ${{ fromJSON((!inputs.app || inputs.app == 'all') && '["wealthboard","pocketplaybox","transly","contributionroom"]' || format('["{0}"]', inputs.app)) }}
         report: ${{ fromJSON(inputs.mode == 'ranks' && '["ranks"]' || inputs.mode == 'suggestions' && '["apple","play"]' || '["apple","play","ranks"]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 330
