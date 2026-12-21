@@ -1,484 +1,483 @@
 date,country,seed,suggestion,suggest_position,difficulty_median_ratings_top5,results
-2026-12-18,AU,speech to text,speech to text: online offline,1,0,10
-2026-12-18,AU,offline translator,offline translator,1,4,9
-2026-12-18,AU,transcribe,transcribe voice to text,1,5,10
-2026-12-18,AU,voice to text,voice to text free app,1,6,9
-2026-12-18,AU,lecture,lecture scribe - transcriber,1,7,10
-2026-12-18,AU,live subtitles,twincaption: live subtitles,1,22,10
-2026-12-18,AU,live captions,live captions &amp; translator,1,62,10
-2026-12-18,AU,meeting transcriber,hushdraft: meeting transcriber,1,124,10
-2026-12-18,AU,video subtitles,auto caption: video subtitles,1,210,10
-2026-12-18,AU,audio to text,audio to text converter,1,729,10
-2026-12-18,AU,notes recorder,ai meeting notes recorder,1,896,10
-2026-12-18,AU,camera translator,camera translator,1,1549,9
-2026-12-18,AU,transcription,transcription speech to text,1,2135,10
-2026-12-18,AU,translator,translator app for iphone,1,6572,9
-2026-12-18,AU,voice recorder,voice recorder for iphone,1,,0
-2026-12-18,AU,lecture,carnet de lectures,2,0,7
-2026-12-18,AU,speech to text,speech to text: audio notes,2,1,10
-2026-12-18,AU,meeting transcriber,meeting transcriber: saidby,2,27,10
-2026-12-18,AU,live subtitles,gametranslator: live subtitles,2,35,10
-2026-12-18,AU,video subtitles,kapzi: auto video subtitles,2,62,10
-2026-12-18,AU,live captions,clearbig: large live captions,2,140,10
-2026-12-18,AU,audio to text,quicktranscribe: audio to text,2,143,10
-2026-12-18,AU,offline translator,parley: offline translator,2,162,10
-2026-12-18,AU,voice recorder,free voice recorder for iphone,2,325,10
-2026-12-18,AU,camera translator,lingovia: camera translator,2,637,10
-2026-12-18,AU,transcribe,transcribe audio to text,2,729,10
-2026-12-18,AU,transcription,transcription voice recording apps,2,753,10
-2026-12-18,AU,notes recorder,notealbum: ai notes &amp; recorder,2,896,10
-2026-12-18,AU,voice to text,voice recorder: voice to text,2,2135,10
-2026-12-18,AU,translator,translator free,2,6572,9
-2026-12-18,AU,live subtitles,subtivo: live subtitles,3,2,10
-2026-12-18,AU,transcribe,transcribe video to text,3,5,10
-2026-12-18,AU,voice to text,ai voice to text,3,7,10
-2026-12-18,AU,transcription,linen: transcription,3,13,10
-2026-12-18,AU,lecture,lecture recorder - clearly,3,18,10
-2026-12-18,AU,live captions,nalscribe: live captions,3,69,10
-2026-12-18,AU,video subtitles,auto caption video subtitles,3,83,10
-2026-12-18,AU,speech to text,offline speech to text: wren,3,87,10
-2026-12-18,AU,audio to text,olvoice — audio to text,3,143,10
-2026-12-18,AU,notes recorder,notes recorder,3,280,10
-2026-12-18,AU,offline translator,otherwords: offline translator,3,326,10
-2026-12-18,AU,meeting transcriber,meeting transcriber: ai notes,3,896,10
-2026-12-18,AU,dictation,apple dictation,3,1388,10
-2026-12-18,AU,camera translator,camera translator - ai ocr +,3,1549,10
-2026-12-18,AU,translator,translator,3,6572,8
-2026-12-18,AU,voice recorder,voice recorder,3,15740,10
-2026-12-18,AU,live captions,live caption-screen translate,4,4,10
-2026-12-18,AU,live subtitles,hono translate: live subtitles,4,4,10
-2026-12-18,AU,voice to text,transcribe voice to text free,4,5,10
-2026-12-18,AU,speech to text,offtext: speech to text,4,87,10
-2026-12-18,AU,transcribe,transcribe me,4,111,10
-2026-12-18,AU,transcription,sagatech transcription,4,124,10
-2026-12-18,AU,notes recorder,supernote notes recorder&amp;photo,4,280,10
-2026-12-18,AU,camera translator,camera translator - scan photo,4,309,10
-2026-12-18,AU,offline translator,peranto — offline translator,4,326,10
-2026-12-18,AU,video subtitles,video subtitles&amp;captions maker,4,441,10
-2026-12-18,AU,lecture,lecturenotes ai: voice to text,4,536,10
-2026-12-18,AU,voice recorder,voice recorder &amp; transcribe,4,773,10
-2026-12-18,AU,dictation,clear dictation keyboard,4,927,9
-2026-12-18,AU,translator,translator go,4,4081,9
-2026-12-18,AU,meeting transcriber,private meeting transcriber,4,,0
-2026-12-18,AU,notes recorder,ai doctor notes recorder,5,0,10
-2026-12-18,AU,meeting transcriber,scribr: ai meeting transcriber,5,19,10
-2026-12-18,AU,transcription,hypescribe: ai transcription,5,22,10
-2026-12-18,AU,live subtitles,live subtitles – scriptcreek,5,22,10
-2026-12-18,AU,live captions,live captions: transcribe,5,35,10
-2026-12-18,AU,speech to text,talkalog: speech to text,5,87,10
-2026-12-18,AU,translator,translator keyboard,5,225,9
-2026-12-18,AU,video subtitles,ai captions: video &amp; subtitles,5,255,10
-2026-12-18,AU,offline translator,offline translator: italian,5,293,10
-2026-12-18,AU,audio to text,audio to text: voice messages,5,640,10
-2026-12-18,AU,dictation,vocalis – dictation &amp; notes,5,1358,9
-2026-12-18,AU,camera translator,camera translator app,5,4081,10
-2026-12-18,AU,lecture,lecture pro,5,7482,9
-2026-12-18,AU,transcribe,transcribe,5,,0
-2026-12-18,AU,transcription,phonofield: ipa transcription,6,4,10
-2026-12-18,AU,speech to text,dictation speech to text free,6,4,10
-2026-12-18,AU,lecture,lecture transcription brainote,6,51,10
-2026-12-18,AU,live subtitles,"auto-translate, live subtitles",6,62,10
-2026-12-18,AU,video subtitles,ai captions: video subtitles,6,62,10
-2026-12-18,AU,live captions,live captions: ekto,6,140,9
-2026-12-18,AU,audio to text,audio to text convertor +,6,143,10
-2026-12-18,AU,offline translator,offline translator: spanish hd,6,326,10
-2026-12-18,AU,dictation,polish spelling &amp; dictation,6,583,10
-2026-12-18,AU,camera translator,camera translator-text grabber,6,637,9
-2026-12-18,AU,transcribe,transcribe speech to text,6,729,10
-2026-12-18,AU,voice to text,notta-transcribe voice to text,6,729,10
-2026-12-18,AU,notes recorder,ai meeting notes &amp; recorder,6,989,10
-2026-12-18,AU,voice recorder,dictara: voice recorder app,6,1113,10
-2026-12-18,AU,translator,translator-onetrans,6,5393,7
-2026-12-18,AU,lecture,lecture recording,7,1,10
-2026-12-18,AU,transcription,whisper transcription,7,2,10
-2026-12-18,AU,dictation,dictafon: voice dictation,7,6,9
-2026-12-18,AU,video subtitles,ai subtitle - video subtitles,7,16,10
-2026-12-18,AU,voice recorder,voxa voice recorder,7,28,10
-2026-12-18,AU,live subtitles,echo: k-pop live subtitles,7,82,9
-2026-12-18,AU,live captions,live captions &amp; transcriber,7,83,10
-2026-12-18,AU,audio to text,audio to text - record to text,7,111,10
-2026-12-18,AU,offline translator,offline translator: german,7,198,9
-2026-12-18,AU,transcribe,live transcribe,7,313,10
-2026-12-18,AU,voice to text,openwhispr: voice to text,7,386,10
-2026-12-18,AU,translator,dog translator,7,425,9
-2026-12-18,AU,notes recorder,ai voice notes recorder : gist,7,753,10
-2026-12-18,AU,camera translator,camera translator ai,7,904,10
-2026-12-18,AU,live captions,"live captions, translation",8,0,10
-2026-12-18,AU,voice to text,free voice to text,8,4,10
-2026-12-18,AU,transcribe,transcribe video,8,5,10
-2026-12-18,AU,audio to text,audio to text converter ai,8,9,10
-2026-12-18,AU,transcription,whisper: offline transcription,8,13,10
-2026-12-18,AU,live subtitles,sidetitles: live subtitles,8,22,10
-2026-12-18,AU,dictation,dictee: live dictation,8,47,9
-2026-12-18,AU,video subtitles,ai video subtitles &amp; captions,8,255,10
-2026-12-18,AU,offline translator,offline translator - ot pro,8,326,10
-2026-12-18,AU,lecture,lecture recorder – earnote,8,585,10
-2026-12-18,AU,notes recorder,aimo | ai voice notes recorder,8,753,10
-2026-12-18,AU,voice recorder,wristnotes: voice recorder,8,773,10
-2026-12-18,AU,camera translator,camera translator photo,8,904,10
-2026-12-18,AU,translator,translator phone,8,1985,10
-2026-12-18,AU,speech to text,dictation speech to text,8,2135,10
-2026-12-18,CA,live subtitles,live subtitles,1,2,10
-2026-12-18,CA,live captions,live caption-screen translate,1,4,10
-2026-12-18,CA,offline translator,offline translator,1,12,9
-2026-12-18,CA,speech to text,speech to text voice typing,1,50,10
-2026-12-18,CA,video subtitles,kapzi: auto video subtitles,1,106,10
-2026-12-18,CA,meeting transcriber,hushdraft: meeting transcriber,1,233,10
-2026-12-18,CA,transcribe,transcribe audio to text,1,908,10
-2026-12-18,CA,transcription,transcription speech to text,1,908,10
-2026-12-18,CA,audio to text,audio to text free,1,908,10
-2026-12-18,CA,notes recorder,ai meeting notes recorder,1,1299,10
-2026-12-18,CA,voice to text,voice to text free,1,1441,9
-2026-12-18,CA,voice recorder,free voice recorder for iphone,1,1809,10
-2026-12-18,CA,dictation,dictation,1,2244,10
-2026-12-18,CA,camera translator,camera translator free,1,2402,10
-2026-12-18,CA,translator,translator app free,1,15289,9
-2026-12-18,CA,lecture,lecture de livre,1,43669,10
-2026-12-18,CA,speech to text,speech to text: online offline,2,0,10
-2026-12-18,CA,transcribe,transcribe video into text,2,3,10
-2026-12-18,CA,live subtitles,twincaption: live subtitles,2,3,10
-2026-12-18,CA,dictation,clear dictation keyboard,2,76,10
-2026-12-18,CA,video subtitles,auto captions: video subtitles,2,137,10
-2026-12-18,CA,audio to text,olvoice — audio to text,2,236,10
-2026-12-18,CA,transcription,transcription,2,544,10
-2026-12-18,CA,notes recorder,notealbum: ai notes &amp; recorder,2,754,10
-2026-12-18,CA,offline translator,parley: offline translator,2,783,9
-2026-12-18,CA,meeting transcriber,meeting transcriber: ai notes,2,1299,10
-2026-12-18,CA,voice to text,voice to text,2,2244,9
-2026-12-18,CA,camera translator,camera translator,2,2402,9
-2026-12-18,CA,lecture,lecture recorder,2,5507,10
-2026-12-18,CA,voice recorder,voice recorder free,2,14380,10
-2026-12-18,CA,translator,translator,2,15289,9
-2026-12-18,CA,meeting transcriber,meeting transcriber: saidby,3,4,10
-2026-12-18,CA,live subtitles,hono translate: live subtitles,3,6,9
-2026-12-18,CA,live captions,clearbig: large live captions,3,135,10
-2026-12-18,CA,transcribe,transcribe me,3,233,10
-2026-12-18,CA,transcription,linen: transcription audio,3,233,10
-2026-12-18,CA,video subtitles,video subtitles&amp;captions maker,3,253,10
-2026-12-18,CA,offline translator,otherwords: offline translator,3,775,10
-2026-12-18,CA,dictation,vocalis – dictation &amp; notes,3,805,10
-2026-12-18,CA,speech to text,speech to text: audio notes,3,908,10
-2026-12-18,CA,translator,translator app free voice,3,1312,9
-2026-12-18,CA,voice to text,voice recorder: voice to text,3,1441,10
-2026-12-18,CA,lecture,lecture de texte,3,1881,10
-2026-12-18,CA,camera translator,lingovia: camera translator,3,1990,10
-2026-12-18,CA,notes recorder,notes recorder,3,10355,10
-2026-12-18,CA,voice recorder,voice recorder,3,14380,10
-2026-12-18,CA,live subtitles,live subtitles – scriptcreek,4,3,10
-2026-12-18,CA,live captions,live captions: transcribe,4,23,10
-2026-12-18,CA,video subtitles,ai subtitle - video subtitles,4,28,10
-2026-12-18,CA,speech to text,offline speech to text: wren,4,73,10
-2026-12-18,CA,dictation,dictafon: voice dictation,4,76,10
-2026-12-18,CA,transcription,phonofield : transcription api,4,180,10
-2026-12-18,CA,meeting transcriber,audionyx: meeting transcriber,4,233,10
-2026-12-18,CA,translator,translator keyboard,4,450,9
-2026-12-18,CA,notes recorder,supernote notes recorder&amp;photo,4,578,10
-2026-12-18,CA,transcribe,transcriber • speech to text,4,908,10
-2026-12-18,CA,voice to text,notta-transcribe voice to text,4,908,10
-2026-12-18,CA,camera translator,camera translator: translate +,4,1210,10
-2026-12-18,CA,voice recorder,voice recorder pro,4,1809,10
-2026-12-18,CA,audio to text,ai transcript: audio to text,4,1859,9
-2026-12-18,CA,offline translator,peranto — offline translator,4,2087,9
-2026-12-18,CA,lecture,lecture audio,4,26797,10
-2026-12-18,CA,notes recorder,ai doctor notes recorder,5,0,10
-2026-12-18,CA,speech to text,offtext: speech to text,5,73,10
-2026-12-18,CA,live subtitles,captionrelay: live subtitles,5,83,10
-2026-12-18,CA,dictation,flowlet: voice dictation,5,111,10
-2026-12-18,CA,live captions,live captions: ekto,5,137,9
-2026-12-18,CA,transcription,sagatech transcription,5,180,10
-2026-12-18,CA,meeting transcriber,private meeting transcriber,5,182,10
-2026-12-18,CA,camera translator,camera translator - scan photo,5,195,10
-2026-12-18,CA,audio to text,free transcribe audio to text,5,236,10
-2026-12-18,CA,transcribe,live transcribe,5,586,10
-2026-12-18,CA,voice to text,openwhispr: voice to text,5,726,10
-2026-12-18,CA,video subtitles,ai video subtitles generator,5,774,10
-2026-12-18,CA,voice recorder,voice recorder &amp; transcribe,5,2410,10
-2026-12-18,CA,translator,translator go free,5,7527,9
-2026-12-18,CA,offline translator,offline translator: spanish hd,5,16626,9
-2026-12-18,CA,lecture,lecture,5,61094,10
-2026-12-18,CA,live subtitles,parrot: live subtitles,6,13,9
-2026-12-18,CA,camera translator,camera translator ai,6,25,10
-2026-12-18,CA,transcription,hypescribe: ai transcription,6,42,10
-2026-12-18,CA,video subtitles,auto caption video subtitles,6,135,10
-2026-12-18,CA,speech to text,talkalog: speech to text,6,171,10
-2026-12-18,CA,lecture,lecture enfant,6,355,10
-2026-12-18,CA,live captions,live captions &amp; transcriber,6,379,10
-2026-12-18,CA,notes recorder,ai meeting notes &amp; recorder,6,541,10
-2026-12-18,CA,voice to text,ai summary: voice to text memo,6,553,10
-2026-12-18,CA,audio to text,audio to text transcriber－echo,6,568,10
-2026-12-18,CA,transcribe,transcribe,6,685,10
-2026-12-18,CA,dictation,kepka: ai dictation keyboard,6,933,10
-2026-12-18,CA,meeting transcriber,scribr: ai meeting transcriber,6,1312,10
-2026-12-18,CA,translator,translator go,6,15289,9
-2026-12-18,CA,offline translator,offline translator: italian,6,15289,10
-2026-12-18,CA,audio to text,audio to text: voice messages,7,5,10
-2026-12-18,CA,live subtitles,sidetitles: live subtitles,7,6,10
-2026-12-18,CA,transcribe,transcribe video to text,7,14,10
-2026-12-18,CA,voice to text,voice to text - dictation,7,35,10
-2026-12-18,CA,video subtitles,"auto captions, video subtitles",7,135,10
-2026-12-18,CA,transcription,live captions: transcription,7,139,10
-2026-12-18,CA,lecture,lecture scribe - transcriber,7,233,10
-2026-12-18,CA,live captions,live captions - captio ai,7,253,10
-2026-12-18,CA,notes recorder,ai voice notes recorder : gist,7,541,10
-2026-12-18,CA,dictation,termecho: audio dictation,7,873,10
-2026-12-18,CA,voice recorder,neomemos: voice recorder,7,1340,10
-2026-12-18,CA,camera translator,camera translator app,7,2402,10
-2026-12-18,CA,offline translator,offline translator 8 languages,7,3643,10
-2026-12-18,CA,translator,translate picture,7,3700,10
-2026-12-18,CA,dictation,默書時間 - 小學默書 dictation,8,0,10
-2026-12-18,CA,live captions,"live captions, translation",8,0,10
-2026-12-18,CA,live subtitles,vi translator - live subtitles,8,0,10
-2026-12-18,CA,audio to text,audio to text converter,8,8,10
-2026-12-18,CA,video subtitles,caption ai: video subtitles,8,253,10
-2026-12-18,CA,lecture,lecture à voix haute avec bobo,8,306,9
-2026-12-18,CA,offline translator,offline translator pro 8 lang,8,307,10
-2026-12-18,CA,notes recorder,capture ai: notes &amp; recorder,8,754,10
-2026-12-18,CA,camera translator,camera translator-text grabber,8,1210,9
-2026-12-18,CA,voice recorder,voxa voice recorder,8,1264,10
-2026-12-18,CA,voice to text,natural reader: voice to text,8,1288,10
-2026-12-18,CA,transcribe,transcribe audio,8,1420,10
-2026-12-18,CA,transcription,voice transcription,8,1420,10
-2026-12-18,CA,translator,translator enence,8,2568,10
-2026-12-18,GB,live captions,live captions,1,3,9
-2026-12-18,GB,live subtitles,live subtitles,1,3,10
-2026-12-18,GB,video subtitles,video subtitles translate,1,3,10
-2026-12-18,GB,offline translator,offline translator,1,12,10
-2026-12-18,GB,speech to text,speech to text app,1,88,10
-2026-12-18,GB,transcription,transcription speech to text,1,1043,10
-2026-12-18,GB,notes recorder,notealbum: ai notes &amp; recorder,1,1318,10
-2026-12-18,GB,meeting transcriber,meeting transcriber,1,2334,10
-2026-12-18,GB,dictation,free dictation app,1,2910,10
-2026-12-18,GB,transcribe,transcribe · audio to text,1,5317,10
-2026-12-18,GB,camera translator,camera translator free,1,9006,10
-2026-12-18,GB,lecture,ai lecture note taker,1,10546,9
-2026-12-18,GB,voice to text,voice to text free,1,15700,9
-2026-12-18,GB,translator,translator app free,1,24179,9
-2026-12-18,GB,voice recorder,voice recorder for iphone,1,45247,10
-2026-12-18,GB,transcribe,transcribe audio to text: wax,2,0,10
-2026-12-18,GB,speech to text,speech to text: online offline,2,0,10
-2026-12-18,GB,live captions,live caption-screen translate,2,2,10
-2026-12-18,GB,live subtitles,twincaption: live subtitles,2,27,10
-2026-12-18,GB,transcription,transcription speech to text free,2,144,10
-2026-12-18,GB,video subtitles,hearcap: video subtitles,2,231,10
-2026-12-18,GB,meeting transcriber,hushdraft: meeting transcriber,2,240,10
-2026-12-18,GB,lecture,lecture scribe - transcriber,2,287,10
-2026-12-18,GB,audio to text,quicktranscribe: audio to text,2,434,10
-2026-12-18,GB,offline translator,parley: offline translator,2,570,10
-2026-12-18,GB,notes recorder,notes recorder,2,1472,10
-2026-12-18,GB,voice to text,voice to text,2,3420,9
-2026-12-18,GB,dictation,dictation to text,2,3420,10
-2026-12-18,GB,camera translator,lingovia: camera translator,2,4043,10
-2026-12-18,GB,voice recorder,voice recorder free,2,45247,10
-2026-12-18,GB,translator,translator,2,,0
-2026-12-18,GB,lecture,carnet de lectures,3,0,9
-2026-12-18,GB,voice to text,voice to text translator,3,8,10
-2026-12-18,GB,meeting transcriber,meeting transcriber: ai notes,3,17,10
-2026-12-18,GB,transcribe,transcribe video to text,3,19,10
-2026-12-18,GB,live subtitles,gametranslator: live subtitles,3,27,10
-2026-12-18,GB,speech to text,speech to text: audio notes,3,154,10
-2026-12-18,GB,video subtitles,kapzi: auto video subtitles,3,277,10
-2026-12-18,GB,transcription,transcription,3,287,10
-2026-12-18,GB,notes recorder,supernote notes recorder&amp;photo,3,424,10
-2026-12-18,GB,audio to text,audio to text,3,825,9
-2026-12-18,GB,live captions,live captions &amp; translator,3,849,10
-2026-12-18,GB,offline translator,otherwords: offline translator,3,849,10
-2026-12-18,GB,dictation,clear dictation keyboard,3,1151,10
-2026-12-18,GB,translator,translator speaking,3,2965,9
-2026-12-18,GB,camera translator,camera translator: translate +,3,4718,10
-2026-12-18,GB,voice recorder,voice recorder,3,45247,10
-2026-12-18,GB,live subtitles,subtivo: live subtitles,4,27,10
-2026-12-18,GB,dictation,vocalis – dictation &amp; notes,4,106,10
-2026-12-18,GB,speech to text,offline speech to text: wren,4,147,10
-2026-12-18,GB,notes recorder,ai doctor notes recorder,4,147,10
-2026-12-18,GB,lecture,lecture 365,4,179,8
-2026-12-18,GB,meeting transcriber,audionyx: meeting transcriber,4,287,10
-2026-12-18,GB,video subtitles,auto caption video subtitles,4,289,10
-2026-12-18,GB,live captions,clearbig: large live captions,4,402,10
-2026-12-18,GB,transcription,transcription: voice recorder,4,651,10
-2026-12-18,GB,transcribe,transcribe · audio to text free,4,825,10
-2026-12-18,GB,camera translator,camera translator - scan photo,4,1323,10
-2026-12-18,GB,voice to text,voice recorder: voice to text,4,1472,10
-2026-12-18,GB,offline translator,peranto — offline translator,4,4043,10
-2026-12-18,GB,translator,translator app translate voice,4,24179,10
-2026-12-18,GB,live subtitles,hono translate: live subtitles,5,3,10
-2026-12-18,GB,lecture,dr najeeb lectures,5,7,8
-2026-12-18,GB,dictation,dictafon: voice dictation,5,95,10
-2026-12-18,GB,speech to text,offtext: speech to text,5,147,10
-2026-12-18,GB,transcription,linen: transcription,5,149,10
-2026-12-18,GB,live captions,ava live captions,5,205,9
-2026-12-18,GB,meeting transcriber,private meeting transcriber,5,231,10
-2026-12-18,GB,voice to text,bangla voice to text keyboard,5,627,10
-2026-12-18,GB,video subtitles,video subtitles&amp;captions maker,5,993,10
-2026-12-18,GB,translator,translator keyboard,5,995,9
-2026-12-18,GB,audio to text,ai transcript: audio to text,5,1043,9
-2026-12-18,GB,transcribe,transcribe,5,1083,10
-2026-12-18,GB,notes recorder,ai meeting notes &amp; recorder,5,1318,10
-2026-12-18,GB,voice recorder,voice recorder pro,5,2085,10
-2026-12-18,GB,camera translator,camera translator app,5,2965,9
-2026-12-18,GB,offline translator,offline translator: italian,5,23765,10
-2026-12-18,GB,live subtitles,live subtitles: transcribe,6,3,10
-2026-12-18,GB,transcription,sagatech transcription,6,49,10
-2026-12-18,GB,dictation,dictee: live dictation,6,63,10
-2026-12-18,GB,speech to text,talkalog: speech to text,6,132,10
-2026-12-18,GB,live captions,nalscribe: live captions,6,165,9
-2026-12-18,GB,video subtitles,auto captions: video subtitles,6,277,10
-2026-12-18,GB,meeting transcriber,scribr: ai meeting transcriber,6,287,10
-2026-12-18,GB,voice to text,bangla voice to text,6,423,10
-2026-12-18,GB,notes recorder,ai voice notes recorder : gist,6,651,10
-2026-12-18,GB,offline translator,offline translator: spanish hd,6,849,10
-2026-12-18,GB,lecture,lecture recorder - clearly,6,865,10
-2026-12-18,GB,transcribe,transcribe me,6,1043,10
-2026-12-18,GB,camera translator,camera translator photo,6,1323,10
-2026-12-18,GB,audio to text,meeting minutes-audio to text,6,2295,10
-2026-12-18,GB,voice recorder,voice recorder lite,6,3216,10
-2026-12-18,GB,translator,translator go,6,23765,9
-2026-12-18,GB,live subtitles,live subtitles – scriptcreek,7,27,10
-2026-12-18,GB,offline translator,offline translator: german,7,47,9
-2026-12-18,GB,dictation,flowlet: voice dictation,7,95,10
-2026-12-18,GB,live captions,live captions: ekto,7,110,9
-2026-12-18,GB,lecture,lecturenotes ai: voice to text,7,154,10
-2026-12-18,GB,video subtitles,ai subtitle - video subtitles,7,376,10
-2026-12-18,GB,notes recorder,echox – ai notes &amp; recorder,7,651,10
-2026-12-18,GB,transcription,voice recorder &amp; transcription,7,785,10
-2026-12-18,GB,transcribe,transcribe audio to text,7,1043,9
-2026-12-18,GB,voice recorder,voice recorder &amp; audio editor,7,1472,10
-2026-12-18,GB,translator,translate camera,7,2698,10
-2026-12-18,GB,camera translator,camera translator-text grabber,7,3138,9
-2026-12-18,GB,voice to text,translate voice to text,7,,0
-2026-12-18,GB,live subtitles,live translate: live subtitles,8,1,10
-2026-12-18,GB,transcribe,transcribe video,8,19,10
-2026-12-18,GB,transcription,hypescribe: ai transcription,8,108,10
-2026-12-18,GB,lecture,lecture transcription brainote,8,108,9
-2026-12-18,GB,notes recorder,karl: meeting notes &amp; recorder,8,180,10
-2026-12-18,GB,live captions,live captions &amp; transcriber,8,231,10
-2026-12-18,GB,voice recorder,voice recorder and transcribe,8,733,10
-2026-12-18,GB,camera translator,camera translator ai,8,849,10
-2026-12-18,GB,video subtitles,ai video subtitles &amp; captions,8,993,10
-2026-12-18,GB,voice to text,notta transcribe voice to text,8,1043,10
-2026-12-18,GB,dictation,kepka: ai dictation keyboard,8,1151,10
-2026-12-18,GB,offline translator,offline translator 8 languages,8,4043,10
-2026-12-18,GB,translator,translator-onetrans,8,9006,8
-2026-12-18,US,speech to text,speech to text: online offline,1,0,10
-2026-12-18,US,live captions,live captions,1,41,9
-2026-12-18,US,live subtitles,live subtitles,1,44,9
-2026-12-18,US,audio to text,quicktranscribe: audio to text,1,667,10
-2026-12-18,US,video subtitles,video subtitles,1,1610,9
-2026-12-18,US,transcribe,transcribe audio to text,1,11080,9
-2026-12-18,US,transcription,transcription audio to text,1,11080,10
-2026-12-18,US,voice to text,voice to text free,1,11356,9
-2026-12-18,US,notes recorder,notes recorder,1,12851,9
-2026-12-18,US,meeting transcriber,meeting transcriber,1,14834,10
-2026-12-18,US,lecture,lecture recorder,1,17600,10
-2026-12-18,US,dictation,dictation speech to text,1,22017,9
-2026-12-18,US,voice recorder,voice recorder,1,25553,9
-2026-12-18,US,camera translator,camera translator free,1,26901,9
-2026-12-18,US,translator,google translator free,1,386574,9
-2026-12-18,US,transcribe,transcribe me,2,37,10
-2026-12-18,US,live captions,live captions free,2,41,9
-2026-12-18,US,offline translator,free offline translator,2,44,9
-2026-12-18,US,dictation,dictation speech to text free,2,545,9
-2026-12-18,US,meeting transcriber,hushdraft: meeting transcriber,2,862,10
-2026-12-18,US,transcription,transcription video to text,2,1130,10
-2026-12-18,US,video subtitles,auto caption: video subtitles,2,1594,10
-2026-12-18,US,live subtitles,twincaption: live subtitles,2,1610,10
-2026-12-18,US,voice to text,voice to text transcribe,2,4021,9
-2026-12-18,US,voice recorder,voice recorder to text,2,4021,9
-2026-12-18,US,audio to text,audio to text converter free,2,4021,10
-2026-12-18,US,notes recorder,notealbum: ai notes &amp; recorder,2,5746,10
-2026-12-18,US,speech to text,speech to text app free,2,33586,9
-2026-12-18,US,lecture,lecture note taking app,2,68017,10
-2026-12-18,US,camera translator,camera translator,2,84432,9
-2026-12-18,US,translator,translator,2,157840,9
-2026-12-18,US,audio to text,voicecopy: audio to text,3,2,10
-2026-12-18,US,live subtitles,gametranslator: live subtitles,3,6,10
-2026-12-18,US,transcribe,transcribe video to text free,3,7,9
-2026-12-18,US,live captions,apple live captions,3,17,9
-2026-12-18,US,meeting transcriber,meeting transcriber: ai notes,3,21,10
-2026-12-18,US,transcription,transcription free,3,75,10
-2026-12-18,US,video subtitles,kapzi: auto video subtitles,3,242,10
-2026-12-18,US,speech to text,speech to text for deaf,3,537,9
-2026-12-18,US,dictation,dictation app with transcription feature,3,694,10
-2026-12-18,US,offline translator,otherwords: offline translator,3,2808,10
-2026-12-18,US,voice to text,voice to text for hearing impaired,3,4289,9
-2026-12-18,US,notes recorder,supernote notes recorder&amp;photo,3,4481,10
-2026-12-18,US,camera translator,lingovia: camera translator,3,8858,10
-2026-12-18,US,lecture,lecture musique,3,62467,10
-2026-12-18,US,voice recorder,voice recorder free,3,74379,9
-2026-12-18,US,translator,translator – speak &amp; translate,3,,0
-2026-12-18,US,transcribe,transcribe speech to text,4,26,9
-2026-12-18,US,meeting transcriber,meeting transcriber: saidby,4,29,10
-2026-12-18,US,live subtitles,subtivo: live subtitles,4,85,10
-2026-12-18,US,transcription,transcription pro,4,179,9
-2026-12-18,US,lecture,lecture du coran,4,406,10
-2026-12-18,US,video subtitles,auto captions: video subtitles,4,1537,10
-2026-12-18,US,offline translator,peranto — offline translator,4,2808,10
-2026-12-18,US,live captions,live captions &amp; translator,4,3910,10
-2026-12-18,US,camera translator,camera translator: ai picture,4,5502,10
-2026-12-18,US,notes recorder,ai meeting notes &amp; recorder,4,9828,10
-2026-12-18,US,speech to text,speech to text: voice to text,4,11080,9
-2026-12-18,US,voice to text,voice to text notes,4,11080,9
-2026-12-18,US,voice recorder,voice recorder: rec &amp; play,4,16598,10
-2026-12-18,US,dictation,dictation,4,22017,10
-2026-12-18,US,translator,translator go,4,84432,9
-2026-12-18,US,offline translator,offline translator,5,74,9
-2026-12-18,US,voice to text,voice to text dictation,5,136,9
-2026-12-18,US,transcribe,transcribe video to text,5,204,9
-2026-12-18,US,dictation,dictation keyboard,5,1136,10
-2026-12-18,US,translator,carafe: restaurant translator,5,1158,9
-2026-12-18,US,meeting transcriber,audionyx: meeting transcriber,5,1517,10
-2026-12-18,US,video subtitles,veyra: video subtitles,5,1610,10
-2026-12-18,US,live captions,caption life - live captions,5,2407,9
-2026-12-18,US,audio to text,olvoice — audio to text,5,5444,10
-2026-12-18,US,lecture,lecture coran,5,7596,10
-2026-12-18,US,transcription,transcription: voice recorder,5,7764,10
-2026-12-18,US,voice recorder,voice recorder &amp; transcribe,5,7764,10
-2026-12-18,US,camera translator,camera translator photo,5,9056,10
-2026-12-18,US,notes recorder,ai meeting notes &amp; recorder free,5,9828,10
-2026-12-18,US,speech to text,speech to text transcriber app,5,11080,9
-2026-12-18,US,live subtitles,hono translate: live subtitles,5,,0
-2026-12-18,US,lecture,lecture summarizer,6,0,8
-2026-12-18,US,notes recorder,ai doctor notes recorder,6,4,10
-2026-12-18,US,voice to text,voice to text journal,6,19,9
-2026-12-18,US,offline translator,nayerly: offline translator,6,74,10
-2026-12-18,US,live subtitles,live subtitles – scriptcreek,6,179,10
-2026-12-18,US,translator,parley: offline translator,6,328,10
-2026-12-18,US,video subtitles,translate video: subtitles,6,415,9
-2026-12-18,US,meeting transcriber,kelam: meeting transcriber,6,862,10
-2026-12-18,US,live captions,clearbig: large live captions,6,1244,10
-2026-12-18,US,camera translator,camera translator ai,6,1797,10
-2026-12-18,US,transcription,transcription,6,3789,10
-2026-12-18,US,transcribe,transcribe audio to text free,6,4021,9
-2026-12-18,US,dictation,hex dictation,6,4236,10
-2026-12-18,US,audio to text,audio to text converter,6,6911,9
-2026-12-18,US,voice recorder,voice recorder &amp; audio editor,6,7489,10
-2026-12-18,US,speech to text,speech to text translator,6,32702,9
-2026-12-18,US,speech to text,speech to text keyboard,7,2,9
-2026-12-18,US,live captions,live caption-screen translate,7,44,9
-2026-12-18,US,live subtitles,"auto-translate, live subtitles",7,85,10
-2026-12-18,US,transcription,transcription studio,7,204,10
-2026-12-18,US,meeting transcriber,lectern: meeting transcriber,7,862,10
-2026-12-18,US,dictation,polish spelling &amp; dictation,7,2726,10
-2026-12-18,US,translator,ai translator - qwen,7,3134,9
-2026-12-18,US,voice recorder,voice recorder with noise reduction feature,7,4021,9
-2026-12-18,US,notes recorder,supernote notes recorder+photo,7,4481,10
-2026-12-18,US,video subtitles,video subtitles&amp;captions maker,7,6507,9
-2026-12-18,US,transcribe,transcribe,7,8327,9
-2026-12-18,US,offline translator,offline translator: spanish hd,7,8713,10
-2026-12-18,US,camera translator,camera translator - scan photo,7,10948,9
-2026-12-18,US,voice to text,voice to text,7,11356,9
-2026-12-18,US,lecture,lecture pdf,7,18887,8
-2026-12-18,US,speech to text,speech to text: speakboard,8,136,10
-2026-12-18,US,meeting transcriber,private meeting transcriber,8,862,10
-2026-12-18,US,offline translator,offline translator: italian,8,1752,10
-2026-12-18,US,dictation,clear dictation keyboard,8,1872,10
-2026-12-18,US,video subtitles,veme.ly: video subtitles,8,2404,10
-2026-12-18,US,transcribe,transcribe plus,8,3826,9
-2026-12-18,US,live subtitles,captionrelay: live subtitles,8,3910,10
-2026-12-18,US,camera translator,camera translator-text grabber,8,4424,9
-2026-12-18,US,live captions,ava live captions,8,5702,10
-2026-12-18,US,transcription,audio transcription,8,6911,10
-2026-12-18,US,notes recorder,ai voice notes recorder : gist,8,7409,10
-2026-12-18,US,voice recorder,voice recorder for singing,8,8433,9
-2026-12-18,US,lecture,lecture,8,17600,10
-2026-12-18,US,translator,translator keyboard,8,21632,9
-2026-12-18,US,voice to text,voice to text translator,8,84432,9
+2026-12-21,AU,transcribe,transcribe voice to text,1,5,10
+2026-12-21,AU,voice to text,voice to text free app,1,6,9
+2026-12-21,AU,lecture,offline lecture recorder,1,18,10
+2026-12-21,AU,live subtitles,twincaption: live subtitles,1,22,10
+2026-12-21,AU,video subtitles,auto caption: video subtitles,1,83,10
+2026-12-21,AU,speech to text,offline speech to text: wren,1,89,9
+2026-12-21,AU,live captions,ting: live captions,1,141,9
+2026-12-21,AU,audio to text,audio to text converter,1,311,10
+2026-12-21,AU,notes recorder,ai meeting notes recorder,1,895,10
+2026-12-21,AU,camera translator,camera translator,1,1549,9
+2026-12-21,AU,voice recorder,voice recorder for iphone,1,15743,10
+2026-12-21,AU,transcription,transcription speech to text,1,,0
+2026-12-21,AU,meeting transcriber,meeting transcriber: ai notes,1,,0
+2026-12-21,AU,translator,translator app for iphone,1,,0
+2026-12-21,AU,offline translator,offline translator,1,,0
+2026-12-21,AU,meeting transcriber,meeting transcriber: saidby,2,27,10
+2026-12-21,AU,video subtitles,auto caption video subtitles,2,83,10
+2026-12-21,AU,voice to text,threadrecap: voice to text,2,89,10
+2026-12-21,AU,live captions,clearbig: large live captions,2,141,10
+2026-12-21,AU,camera translator,lingovia: camera translator,2,309,10
+2026-12-21,AU,transcribe,transcribe audio to text,2,731,10
+2026-12-21,AU,translator,translator free,2,6572,9
+2026-12-21,AU,voice recorder,free voice recorder for iphone,2,15743,10
+2026-12-21,AU,transcription,sagatech transcription,2,,0
+2026-12-21,AU,speech to text,talkalog: speech to text,2,,0
+2026-12-21,AU,lecture,lecturenotes ai: voice to text,2,,0
+2026-12-21,AU,live subtitles,translatebuddy: live subtitles,2,,0
+2026-12-21,AU,offline translator,crossbill: offline translator,2,,0
+2026-12-21,AU,notes recorder,friday: ai notes &amp; recorder,2,,0
+2026-12-21,AU,live subtitles,hono translate: live subtitles,3,3,10
+2026-12-21,AU,transcribe,transcribe video to text,3,5,10
+2026-12-21,AU,live captions,nalscribe: live captions,3,35,10
+2026-12-21,AU,video subtitles,video subtitles&amp;captions maker,3,192,10
+2026-12-21,AU,lecture,lecture recorder - clearly,3,264,10
+2026-12-21,AU,audio to text,audio to text: voice messages,3,640,10
+2026-12-21,AU,offline translator,palavo: offline translator,3,751,10
+2026-12-21,AU,notes recorder,notealbum: ai notes &amp; recorder,3,895,10
+2026-12-21,AU,translator,translator,3,6572,8
+2026-12-21,AU,voice recorder,voice recorder,3,15743,10
+2026-12-21,AU,transcription,phonofield: ipa transcription,3,,0
+2026-12-21,AU,dictation,apple dictation,3,,0
+2026-12-21,AU,meeting transcriber,private meeting transcriber,3,,0
+2026-12-21,AU,camera translator,camera translator - ai ocr +,3,,0
+2026-12-21,AU,live captions,live caption-screen translate,4,4,10
+2026-12-21,AU,transcription,whisper transcription,4,13,10
+2026-12-21,AU,voice to text,ai voice to text,4,17,10
+2026-12-21,AU,audio to text,audio to text - record to text,4,111,10
+2026-12-21,AU,dictation,polish spelling &amp; dictation,4,243,10
+2026-12-21,AU,offline translator,offline translator: italian,4,293,10
+2026-12-21,AU,meeting transcriber,scribr: ai meeting transcriber,4,422,10
+2026-12-21,AU,transcribe,transcribe speech to text,4,731,10
+2026-12-21,AU,notes recorder,vyxora: ai notes &amp; recorder,4,895,10
+2026-12-21,AU,voice recorder,voice recorder: voice memo app,4,1103,10
+2026-12-21,AU,translator,translator go,4,4081,9
+2026-12-21,AU,lecture,lecture pro,4,7480,9
+2026-12-21,AU,speech to text,dictation speech to text free,4,,0
+2026-12-21,AU,live subtitles,live subtitles – scriptcreek,4,,0
+2026-12-21,AU,camera translator,camera translator - scan photo,4,,0
+2026-12-21,AU,video subtitles,ai captions: video &amp; subtitles,4,,0
+2026-12-21,AU,audio to text,audio to text ai transcriber,5,3,10
+2026-12-21,AU,live captions,live captions: transcribe,5,35,10
+2026-12-21,AU,live subtitles,"auto-translate, live subtitles",5,62,10
+2026-12-21,AU,lecture,lecture transcription brainote,5,65,10
+2026-12-21,AU,transcribe,transcribe me,5,111,10
+2026-12-21,AU,translator,translator keyboard,5,236,9
+2026-12-21,AU,offline translator,offline translator: spanish hd,5,640,10
+2026-12-21,AU,voice recorder,voice recorder &amp; clip finder,5,642,10
+2026-12-21,AU,notes recorder,easy note: ai notes &amp; recorder,5,895,10
+2026-12-21,AU,speech to text,dictation speech to text,5,2135,10
+2026-12-21,AU,transcription,whisper: offline transcription,5,,0
+2026-12-21,AU,dictation,flowlet: voice dictation,5,,0
+2026-12-21,AU,camera translator,camera translator app,5,,0
+2026-12-21,AU,video subtitles,ai captions: video subtitles,5,,0
+2026-12-21,AU,lecture,lecture recording,6,1,10
+2026-12-21,AU,video subtitles,ai subtitle - video subtitles,6,16,10
+2026-12-21,AU,dictation,speakveil: voice dictation,6,30,9
+2026-12-21,AU,live captions,live captions: ekto,6,71,9
+2026-12-21,AU,live subtitles,echo: k-pop live subtitles,6,82,9
+2026-12-21,AU,notes recorder,notes recorder,6,280,10
+2026-12-21,AU,voice to text,notta-transcribe voice to text,6,311,10
+2026-12-21,AU,voice recorder,voice recorder &amp; transcripts,6,322,10
+2026-12-21,AU,translator,translator enence,6,751,9
+2026-12-21,AU,camera translator,camera translator-text grabber,6,1018,9
+2026-12-21,AU,transcribe,transcribe,6,,0
+2026-12-21,AU,transcription,audio transcription,6,,0
+2026-12-21,AU,offline translator,offline translator: german,6,,0
+2026-12-21,AU,audio to text,audio to text convertor +,6,,0
+2026-12-21,AU,transcribe,transcribe voice to text free,7,5,10
+2026-12-21,AU,audio to text,audio to text converter ai,7,9,10
+2026-12-21,AU,live subtitles,sidetitles: live subtitles,7,22,10
+2026-12-21,AU,dictation,deva keyboard: voice dictation,7,30,9
+2026-12-21,AU,live captions,live captions &amp; transcriber,7,83,10
+2026-12-21,AU,video subtitles,ai video subtitles &amp; captions,7,255,10
+2026-12-21,AU,offline translator,offline translator - ot pro,7,326,10
+2026-12-21,AU,voice recorder,neomemos: voice recorder,7,585,10
+2026-12-21,AU,speech to text,speech to text+,7,640,10
+2026-12-21,AU,lecture,lecture racing. student,7,848,9
+2026-12-21,AU,camera translator,camera translator ai,7,904,10
+2026-12-21,AU,translator,translator-onetrans,7,5392,8
+2026-12-21,AU,transcription,transcription studio,7,,0
+2026-12-21,AU,voice to text,openwhispr: voice to text,7,,0
+2026-12-21,AU,notes recorder,supernote notes recorder&amp;photo,7,,0
+2026-12-21,AU,dictation,mukshu time: 默書 dictation,8,0,1
+2026-12-21,AU,live captions,"live captions, translation",8,0,10
+2026-12-21,AU,transcription,transcriptionist,8,3,10
+2026-12-21,AU,audio to text,audio to text converter - ai,8,9,10
+2026-12-21,AU,translator,meeting translator ja-en-mn,8,169,10
+2026-12-21,AU,video subtitles,ai video subtitles generator,8,290,10
+2026-12-21,AU,lecture,lecture racing. teacher,8,848,10
+2026-12-21,AU,transcribe,otter transcribe voice notes,8,891,10
+2026-12-21,AU,voice to text,voice to text - dictation,8,891,9
+2026-12-21,AU,notes recorder,ai doctor notes recorder,8,895,10
+2026-12-21,AU,speech to text,speech to text voice typing,8,,0
+2026-12-21,AU,voice recorder,hushbat voice recorder,8,,0
+2026-12-21,AU,live subtitles,vi translator - live subtitles,8,,0
+2026-12-21,AU,offline translator,offline translator 8 languages,8,,0
+2026-12-21,AU,camera translator,camera translator photo,8,,0
+2026-12-21,CA,live subtitles,live subtitles,1,1,10
+2026-12-21,CA,live captions,live captions,1,4,10
+2026-12-21,CA,voice recorder,free voice recorder for iphone,1,164,10
+2026-12-21,CA,transcribe,transcribe audio to text,1,909,10
+2026-12-21,CA,transcription,transcription speech to text,1,909,10
+2026-12-21,CA,audio to text,audio to text free,1,909,10
+2026-12-21,CA,notes recorder,ai meeting notes recorder,1,1299,10
+2026-12-21,CA,voice to text,voice to text free,1,1440,9
+2026-12-21,CA,dictation,dictation,1,2256,10
+2026-12-21,CA,camera translator,camera translator free,1,2402,10
+2026-12-21,CA,translator,translator app free,1,15301,9
+2026-12-21,CA,lecture,lecture de livre,1,43675,10
+2026-12-21,CA,speech to text,speech to text voice typing,1,,0
+2026-12-21,CA,meeting transcriber,meeting transcriber: ai notes,1,,0
+2026-12-21,CA,offline translator,offline translator,1,,0
+2026-12-21,CA,video subtitles,auto caption: video subtitles,1,,0
+2026-12-21,CA,live captions,live caption-screen translate,2,4,10
+2026-12-21,CA,lecture,lecture recorder,2,5,10
+2026-12-21,CA,live subtitles,twincaption: live subtitles,2,13,9
+2026-12-21,CA,meeting transcriber,meeting transcriber: saidby,2,29,10
+2026-12-21,CA,speech to text,offline speech to text: wren,2,73,9
+2026-12-21,CA,video subtitles,auto captions: video subtitles,2,137,10
+2026-12-21,CA,transcription,transcription,2,544,10
+2026-12-21,CA,dictation,polish spelling &amp; dictation,2,934,10
+2026-12-21,CA,notes recorder,friday: ai notes &amp; recorder,2,1054,10
+2026-12-21,CA,offline translator,crossbill: offline translator,2,2089,9
+2026-12-21,CA,voice to text,voice to text,2,2256,9
+2026-12-21,CA,camera translator,camera translator,2,2402,9
+2026-12-21,CA,voice recorder,voice recorder free,2,14382,10
+2026-12-21,CA,translator,translator,2,15301,9
+2026-12-21,CA,transcribe,transcribe video into text,2,,0
+2026-12-21,CA,live subtitles,hono translate: live subtitles,3,4,9
+2026-12-21,CA,live captions,ting: live captions,3,101,9
+2026-12-21,CA,voice to text,threadrecap: voice to text,3,170,10
+2026-12-21,CA,transcribe,transcribe me,3,180,10
+2026-12-21,CA,transcription,phonofield : transcription api,3,183,10
+2026-12-21,CA,meeting transcriber,audionyx: meeting transcriber,3,233,10
+2026-12-21,CA,notes recorder,notealbum: ai notes &amp; recorder,3,280,10
+2026-12-21,CA,video subtitles,video subtitles&amp;captions maker,3,762,10
+2026-12-21,CA,translator,translator app free voice,3,1313,9
+2026-12-21,CA,audio to text,ai transcript: audio to text,3,1859,9
+2026-12-21,CA,lecture,lecture de texte,3,1881,10
+2026-12-21,CA,voice recorder,voice recorder,3,14382,10
+2026-12-21,CA,offline translator,offline translator: spanish hd,3,16626,10
+2026-12-21,CA,speech to text,talkalog: speech to text,3,,0
+2026-12-21,CA,dictation,flowlet: voice dictation,3,,0
+2026-12-21,CA,camera translator,lingovia: camera translator,3,,0
+2026-12-21,CA,dictation,speakveil: voice dictation,4,28,10
+2026-12-21,CA,transcription,sagatech transcription,4,183,10
+2026-12-21,CA,offline translator,offline translator: italian,4,273,10
+2026-12-21,CA,voice to text,notta-transcribe voice to text,4,909,10
+2026-12-21,CA,camera translator,camera translator: translate +,4,1210,10
+2026-12-21,CA,voice recorder,voice recorder pro,4,1813,10
+2026-12-21,CA,notes recorder,notes recorder,4,10373,10
+2026-12-21,CA,lecture,lecture audio,4,27298,10
+2026-12-21,CA,transcribe,transcriber • speech to text,4,,0
+2026-12-21,CA,meeting transcriber,private meeting transcriber,4,,0
+2026-12-21,CA,live captions,clearbig: large live captions,4,,0
+2026-12-21,CA,live subtitles,live subtitles – scriptcreek,4,,0
+2026-12-21,CA,translator,translator keyboard,4,,0
+2026-12-21,CA,video subtitles,ai subtitle - video subtitles,4,,0
+2026-12-21,CA,dictation,deva keyboard: voice dictation,5,92,10
+2026-12-21,CA,live subtitles,captionrelay: live subtitles,5,93,10
+2026-12-21,CA,camera translator,camera translator - scan photo,5,195,10
+2026-12-21,CA,audio to text,audio to text transcriber－echo,5,236,10
+2026-12-21,CA,notes recorder,supernote notes recorder&amp;photo,5,309,10
+2026-12-21,CA,transcribe,transcribe free,5,430,10
+2026-12-21,CA,video subtitles,ai video subtitles generator,5,774,10
+2026-12-21,CA,meeting transcriber,scribr: ai meeting transcriber,5,1313,10
+2026-12-21,CA,lecture,lecture,5,31794,10
+2026-12-21,CA,transcription,sayfold - transcription audio,5,,0
+2026-12-21,CA,voice to text,ai summary: voice to text memo,5,,0
+2026-12-21,CA,voice recorder,voice recorder and audio editor,5,,0
+2026-12-21,CA,live captions,live captions: transcribe,5,,0
+2026-12-21,CA,translator,translator-onetrans,5,,0
+2026-12-21,CA,offline translator,offline translator 8 languages,5,,0
+2026-12-21,CA,dictation,mukshu time: 默書 dictation,6,0,1
+2026-12-21,CA,notes recorder,ai doctor notes recorder,6,0,10
+2026-12-21,CA,live subtitles,parrot: live subtitles,6,13,9
+2026-12-21,CA,live captions,live captions: ekto,6,55,9
+2026-12-21,CA,lecture,novalume: lecture à voix haute,6,77,9
+2026-12-21,CA,video subtitles,auto caption video subtitles,6,135,10
+2026-12-21,CA,speech to text,speech to text+,6,214,10
+2026-12-21,CA,transcribe,transcribe audio to text free,6,236,10
+2026-12-21,CA,offline translator,offline translator - ot pro,6,413,9
+2026-12-21,CA,voice to text,openwhispr: voice to text,6,726,10
+2026-12-21,CA,audio to text,audio to text: voice messages,6,726,10
+2026-12-21,CA,translator,translator go free,6,16626,9
+2026-12-21,CA,transcription,"sorry, what? transcription",6,,0
+2026-12-21,CA,voice recorder,voice recorder &amp; clip finder,6,,0
+2026-12-21,CA,camera translator,camera translator ai,6,,0
+2026-12-21,CA,audio to text,audio to text converter,7,8,10
+2026-12-21,CA,live subtitles,sidetitles: live subtitles,7,13,10
+2026-12-21,CA,speech to text,speech to text: voice notes,7,22,10
+2026-12-21,CA,voice to text,voice to text - dictation,7,35,9
+2026-12-21,CA,dictation,tidy: grammar and dictation,7,75,9
+2026-12-21,CA,live captions,live captions &amp; transcriber,7,106,10
+2026-12-21,CA,video subtitles,"auto captions, video subtitles",7,135,10
+2026-12-21,CA,offline translator,offline translator pro 8 lang,7,307,10
+2026-12-21,CA,transcribe,transcribe,7,685,10
+2026-12-21,CA,notes recorder,ai meeting notes &amp; recorder,7,758,10
+2026-12-21,CA,transcription,voice transcription,7,1419,10
+2026-12-21,CA,camera translator,camera translator app,7,2402,10
+2026-12-21,CA,translator,translate picture,7,3712,10
+2026-12-21,CA,lecture,offline lecture recorder,7,,0
+2026-12-21,CA,voice recorder,voice recorder &amp; transcripts,7,,0
+2026-12-21,CA,live subtitles,vi translator - live subtitles,8,0,10
+2026-12-21,CA,transcription,whisper: offline transcription,8,2,10
+2026-12-21,CA,lecture,readept : lecture rapide,8,3,9
+2026-12-21,CA,translator,translator enence,8,23,9
+2026-12-21,CA,dictation,daily dictation english,8,64,10
+2026-12-21,CA,live captions,live captions &amp; transcribe,8,233,10
+2026-12-21,CA,offline translator,offline translator: german,8,234,10
+2026-12-21,CA,video subtitles,caption ai: video subtitles,8,255,10
+2026-12-21,CA,audio to text,audio to text convertor +,8,299,10
+2026-12-21,CA,camera translator,camera translator-text grabber,8,1210,9
+2026-12-21,CA,voice recorder,hushbat voice recorder,8,1340,10
+2026-12-21,CA,notes recorder,ai voice notes recorder : gist,8,1419,10
+2026-12-21,CA,transcribe,transcribe video to text,8,,0
+2026-12-21,CA,speech to text,speech to text - voice notes,8,,0
+2026-12-21,CA,voice to text,spokenly: voice to text ai,8,,0
+2026-12-21,GB,video subtitles,translate video: subtitles,1,3,10
+2026-12-21,GB,offline translator,offline translator,1,13,10
+2026-12-21,GB,speech to text,speech to text app,1,88,10
+2026-12-21,GB,transcription,transcription speech to text,1,1044,10
+2026-12-21,GB,notes recorder,ai meeting notes recorder,1,1321,10
+2026-12-21,GB,lecture,offline lecture recorder,1,1408,10
+2026-12-21,GB,meeting transcriber,meeting transcriber,1,2335,10
+2026-12-21,GB,translator,translator app free,1,24178,9
+2026-12-21,GB,voice recorder,voice recorder for iphone,1,45254,10
+2026-12-21,GB,transcribe,transcribe · audio to text,1,,0
+2026-12-21,GB,voice to text,voice to text free,1,,0
+2026-12-21,GB,dictation,free dictation app,1,,0
+2026-12-21,GB,live captions,live captions,1,,0
+2026-12-21,GB,live subtitles,live subtitles,1,,0
+2026-12-21,GB,camera translator,camera translator free,1,,0
+2026-12-21,GB,speech to text,offline speech to text: wren,2,57,9
+2026-12-21,GB,transcription,transcription speech to text free,2,144,10
+2026-12-21,GB,transcribe,transcribe · audio to text free,2,825,10
+2026-12-21,GB,audio to text,audio to text,2,825,9
+2026-12-21,GB,meeting transcriber,meeting transcriber: ai notes,2,1321,10
+2026-12-21,GB,dictation,dictation to text,2,3448,9
+2026-12-21,GB,translator,translator,2,9012,9
+2026-12-21,GB,lecture,ai lecture note taker,2,10578,9
+2026-12-21,GB,voice recorder,voice recorder free,2,45254,10
+2026-12-21,GB,voice to text,voice to text,2,,0
+2026-12-21,GB,live captions,live caption-screen translate,2,,0
+2026-12-21,GB,live subtitles,twincaption: live subtitles,2,,0
+2026-12-21,GB,offline translator,crossbill: offline translator,2,,0
+2026-12-21,GB,camera translator,lingovia: camera translator,2,,0
+2026-12-21,GB,video subtitles,auto caption video subtitles,2,,0
+2026-12-21,GB,notes recorder,friday: ai notes &amp; recorder,2,,0
+2026-12-21,GB,transcribe,transcribe audio to text: wax,3,0,10
+2026-12-21,GB,live captions,ting: live captions,3,8,9
+2026-12-21,GB,dictation,flowlet: voice dictation,3,32,10
+2026-12-21,GB,speech to text,talkalog: speech to text,3,132,10
+2026-12-21,GB,transcription,transcription,3,287,10
+2026-12-21,GB,meeting transcriber,audionyx: meeting transcriber,3,596,10
+2026-12-21,GB,video subtitles,video subtitles&amp;captions maker,3,993,10
+2026-12-21,GB,offline translator,palavo: offline translator,3,4042,10
+2026-12-21,GB,translator,translator app translate voice,3,9896,10
+2026-12-21,GB,voice recorder,voice recorder,3,45254,10
+2026-12-21,GB,voice to text,voice to text translator,3,,0
+2026-12-21,GB,lecture,dr najeeb lectures,3,,0
+2026-12-21,GB,live subtitles,translatebuddy: live subtitles,3,,0
+2026-12-21,GB,camera translator,camera translator: translate +,3,,0
+2026-12-21,GB,notes recorder,notealbum: ai notes &amp; recorder,3,,0
+2026-12-21,GB,live subtitles,hono translate: live subtitles,4,3,10
+2026-12-21,GB,transcribe,transcribe video to text,4,19,10
+2026-12-21,GB,dictation,speakveil: voice dictation,4,64,10
+2026-12-21,GB,live captions,clearbig: large live captions,4,110,10
+2026-12-21,GB,lecture,lecture recorder - clearly,4,130,10
+2026-12-21,GB,meeting transcriber,private meeting transcriber,4,240,10
+2026-12-21,GB,video subtitles,auto captions: video subtitles,4,277,10
+2026-12-21,GB,voice to text,threadrecap: voice to text,4,296,10
+2026-12-21,GB,transcription,transcription: voice recorder,4,654,10
+2026-12-21,GB,translator,translator speaking,4,958,9
+2026-12-21,GB,camera translator,camera translator - scan photo,4,1323,9
+2026-12-21,GB,voice recorder,voice recorder singing,4,,0
+2026-12-21,GB,offline translator,offline translator: italian,4,,0
+2026-12-21,GB,audio to text,ai transcript: audio to text,4,,0
+2026-12-21,GB,notes recorder,easy note: ai notes &amp; recorder,4,,0
+2026-12-21,GB,live subtitles,live subtitles: transcribe,5,2,10
+2026-12-21,GB,dictation,deva keyboard: voice dictation,5,52,10
+2026-12-21,GB,live captions,ava live captions,5,110,9
+2026-12-21,GB,transcription,sagatech transcription,5,149,10
+2026-12-21,GB,lecture,lecturenotes ai: voice to text,5,154,10
+2026-12-21,GB,video subtitles,ai subtitle - video subtitles,5,231,10
+2026-12-21,GB,voice to text,bangla voice to text keyboard,5,629,10
+2026-12-21,GB,offline translator,offline translator: spanish hd,5,849,10
+2026-12-21,GB,translator,translator keyboard,5,995,9
+2026-12-21,GB,voice recorder,voice recorder &amp; audio editor,5,2087,10
+2026-12-21,GB,audio to text,meeting minutes-audio to text,5,2295,10
+2026-12-21,GB,transcribe,transcribe me,5,,0
+2026-12-21,GB,meeting transcriber,scribr: ai meeting transcriber,5,,0
+2026-12-21,GB,camera translator,camera translator app,5,,0
+2026-12-21,GB,notes recorder,notes recorder,5,,0
+2026-12-21,GB,dictation,mukshu time: 默書 dictation,6,0,1
+2026-12-21,GB,camera translator,camera translator photo,6,1,10
+2026-12-21,GB,live captions,nalscribe: live captions,6,12,10
+2026-12-21,GB,transcription,phonofield: ipa transcription,6,32,10
+2026-12-21,GB,lecture,lecture transcription brainote,6,108,9
+2026-12-21,GB,live subtitles,live subtitles – scriptcreek,6,189,10
+2026-12-21,GB,notes recorder,supernote notes recorder&amp;photo,6,424,9
+2026-12-21,GB,transcribe,transcribe,6,1044,10
+2026-12-21,GB,speech to text,speech to text+,6,1044,10
+2026-12-21,GB,voice recorder,voice recorder pro,6,2087,10
+2026-12-21,GB,video subtitles,ai video subtitles &amp; captions,6,3720,10
+2026-12-21,GB,voice to text,translate voice to text,6,9012,10
+2026-12-21,GB,translator,translator go,6,23785,9
+2026-12-21,GB,offline translator,offline translator: german,6,,0
+2026-12-21,GB,lecture,lecture recording,7,2,10
+2026-12-21,GB,live captions,live captions: ekto,7,6,9
+2026-12-21,GB,transcription,whisper transcription,7,88,10
+2026-12-21,GB,speech to text,speech to text: ai voice notes,7,94,10
+2026-12-21,GB,dictation,tidy: grammar and dictation,7,307,9
+2026-12-21,GB,voice to text,bangla voice to text,7,424,10
+2026-12-21,GB,notes recorder,ai doctor notes recorder,7,770,10
+2026-12-21,GB,transcribe,transcribe audio to text,7,825,9
+2026-12-21,GB,live subtitles,gametranslator: live subtitles,7,849,10
+2026-12-21,GB,voice recorder,voice recorder reverse,7,2649,10
+2026-12-21,GB,camera translator,camera translator-text grabber,7,2965,9
+2026-12-21,GB,offline translator,offline translator 8 languages,7,4042,10
+2026-12-21,GB,translator,translator china,7,,0
+2026-12-21,GB,video subtitles,ai video subtitles generator,7,,0
+2026-12-21,GB,camera translator,camera translator ai,8,8,10
+2026-12-21,GB,transcription,whisper: offline transcription,8,27,10
+2026-12-21,GB,speech to text,speech to text – voicepen,8,147,9
+2026-12-21,GB,live captions,live captions - captio ai,8,189,10
+2026-12-21,GB,audio to text,uniscribe: audio to text,8,555,9
+2026-12-21,GB,transcribe,transcribe free,8,825,10
+2026-12-21,GB,lecture,lecture pro,8,847,10
+2026-12-21,GB,offline translator,offline translator - ot pro,8,849,10
+2026-12-21,GB,notes recorder,ai meeting notes &amp; recorder,8,1355,10
+2026-12-21,GB,dictation,dictation,8,3448,10
+2026-12-21,GB,translator,translator-onetrans,8,9012,9
+2026-12-21,GB,voice to text,notta transcribe voice to text,8,,0
+2026-12-21,GB,voice recorder,voice recorder lite,8,,0
+2026-12-21,GB,live subtitles,live translate: live subtitles,8,,0
+2026-12-21,GB,video subtitles,"auto captions, video subtitles",8,,0
+2026-12-21,US,live captions,live captions free,1,15,9
+2026-12-21,US,live subtitles,live subtitles,1,45,9
+2026-12-21,US,offline translator,free offline translator,1,74,9
+2026-12-21,US,video subtitles,video subtitles,1,1610,9
+2026-12-21,US,lecture,lecture recorder,1,2379,10
+2026-12-21,US,audio to text,audio to text converter free,1,4022,10
+2026-12-21,US,camera translator,lingovia: camera translator,1,5571,10
+2026-12-21,US,transcribe,transcribe audio to text,1,11085,9
+2026-12-21,US,transcription,transcription audio to text,1,11085,10
+2026-12-21,US,speech to text,speech to text app free,1,11085,9
+2026-12-21,US,voice to text,voice to text free,1,11357,9
+2026-12-21,US,meeting transcriber,meeting transcriber,1,14844,10
+2026-12-21,US,dictation,dictation speech to text,1,22228,9
+2026-12-21,US,voice recorder,voice recorder,1,25556,9
+2026-12-21,US,translator,google translator free,1,386928,9
+2026-12-21,US,notes recorder,ai meeting notes recorder,1,,0
+2026-12-21,US,transcribe,transcribe me,2,37,10
+2026-12-21,US,speech to text,speech to text for deaf,2,59,9
+2026-12-21,US,dictation,dictation speech to text free,2,545,9
+2026-12-21,US,voice to text,voice to text for hearing impaired,2,614,9
+2026-12-21,US,transcription,transcription video to text,2,1131,10
+2026-12-21,US,video subtitles,auto caption: video subtitles,2,1593,10
+2026-12-21,US,live subtitles,twincaption: live subtitles,2,1610,10
+2026-12-21,US,offline translator,crossbill: offline translator,2,2809,9
+2026-12-21,US,meeting transcriber,meeting transcriber: ai notes,2,7420,10
+2026-12-21,US,notes recorder,notes recorder,2,12881,9
+2026-12-21,US,camera translator,camera translator free,2,26899,9
+2026-12-21,US,lecture,lecture note taking app,2,68169,10
+2026-12-21,US,translator,translator,2,157843,9
+2026-12-21,US,voice recorder,voice recorder: voice memo app,2,,0
+2026-12-21,US,live captions,live captions,2,,0
+2026-12-21,US,transcribe,transcribe video to text free,3,7,9
+2026-12-21,US,live captions,live caption-screen translate,3,45,9
+2026-12-21,US,transcription,transcription free,3,75,10
+2026-12-21,US,meeting transcriber,meeting transcriber: saidby,3,318,10
+2026-12-21,US,dictation,dictation app with transcription feature,3,694,10
+2026-12-21,US,live subtitles,translatebuddy: live subtitles,3,1626,10
+2026-12-21,US,voice to text,voice to text transcribe,3,4295,9
+2026-12-21,US,offline translator,palavo: offline translator,3,4741,9
+2026-12-21,US,speech to text,speech to text: voice to text,3,9379,9
+2026-12-21,US,lecture,lecture musique,3,62543,10
+2026-12-21,US,voice recorder,voice recorder free,3,74405,9
+2026-12-21,US,camera translator,camera translator,3,84474,9
+2026-12-21,US,translator,translator – speak &amp; translate,3,,0
+2026-12-21,US,video subtitles,veyra: video subtitles,3,,0
+2026-12-21,US,notes recorder,friday: ai notes &amp; recorder,3,,0
+2026-12-21,US,audio to text,voicecopy: audio to text,4,2,10
+2026-12-21,US,live subtitles,hono translate: live subtitles,4,16,9
+2026-12-21,US,transcribe,transcribe speech to text,4,26,9
+2026-12-21,US,offline translator,offline translator,4,74,9
+2026-12-21,US,transcription,transcription pro,4,179,9
+2026-12-21,US,lecture,lecture du coran,4,407,10
+2026-12-21,US,video subtitles,auto captions: video subtitles,4,1537,10
+2026-12-21,US,camera translator,camera translator: ai picture,4,5571,10
+2026-12-21,US,notes recorder,notealbum: ai notes &amp; recorder,4,5762,10
+2026-12-21,US,live captions,ting: live captions,4,5819,10
+2026-12-21,US,speech to text,speech to text transcriber app,4,11085,9
+2026-12-21,US,voice to text,voice to text notes,4,11085,9
+2026-12-21,US,dictation,dictation,4,22228,10
+2026-12-21,US,translator,translator go,4,84474,9
+2026-12-21,US,meeting transcriber,audionyx: meeting transcriber,4,,0
+2026-12-21,US,voice recorder,voice recorder: rec &amp; play,4,,0
+2026-12-21,US,offline translator,nayerly: offline translator,5,44,10
+2026-12-21,US,live subtitles,live subtitles – scriptcreek,5,85,10
+2026-12-21,US,voice to text,voice to text dictation,5,136,9
+2026-12-21,US,transcribe,transcribe video to text,5,204,9
+2026-12-21,US,dictation,dictation keyboard,5,1139,10
+2026-12-21,US,live captions,clearbig: large live captions,5,1244,10
+2026-12-21,US,meeting transcriber,kelam: meeting transcriber,5,2943,10
+2026-12-21,US,voice recorder,voice recorder to text,5,4022,9
+2026-12-21,US,notes recorder,easy note: ai notes &amp; recorder,5,5762,10
+2026-12-21,US,transcription,transcription: voice recorder,5,9022,10
+2026-12-21,US,lecture,lecture pdf,5,18889,7
+2026-12-21,US,speech to text,speech to text translator,5,32703,9
+2026-12-21,US,translator,carafe: restaurant translator,5,,0
+2026-12-21,US,camera translator,camera translator photo,5,,0
+2026-12-21,US,audio to text,audio to text converter,5,,0
+2026-12-21,US,video subtitles,translate video: subtitles,5,,0
+2026-12-21,US,live captions,apple live captions,6,17,9
+2026-12-21,US,live subtitles,"auto-translate, live subtitles",6,85,10
+2026-12-21,US,offline translator,parley: offline translator,6,86,10
+2026-12-21,US,speech to text,speech to text persian,6,875,10
+2026-12-21,US,camera translator,camera translator ai,6,1878,10
+2026-12-21,US,meeting transcriber,lectern: meeting transcriber,6,3789,10
+2026-12-21,US,transcribe,transcribe audio to text free,6,4022,9
+2026-12-21,US,notes recorder,supernote notes recorder&amp;photo,6,4482,10
+2026-12-21,US,video subtitles,video subtitles&amp;captions maker,6,6513,10
+2026-12-21,US,transcription,audio transcription,6,6911,10
+2026-12-21,US,lecture,lecture coran,6,7602,10
+2026-12-21,US,voice to text,voice to text,6,11357,9
+2026-12-21,US,voice recorder,voice recorder &amp; audio editor,6,13409,10
+2026-12-21,US,translator,translator keyboard,6,21664,9
+2026-12-21,US,dictation,dictation notes,6,93086,10
+2026-12-21,US,lecture,lecture summarizer,7,0,9
+2026-12-21,US,speech to text,speech to text keyboard,7,2,9
+2026-12-21,US,voice to text,voice to text journal,7,19,9
+2026-12-21,US,dictation,dictation groups,7,316,10
+2026-12-21,US,video subtitles,veme.ly: video subtitles,7,375,10
+2026-12-21,US,audio to text,uniscribe: audio to text,7,1516,10
+2026-12-21,US,transcription,transcription,7,3789,10
+2026-12-21,US,live subtitles,captionrelay: live subtitles,7,3910,10
+2026-12-21,US,live captions,nalscribe: live captions,7,4295,10
+2026-12-21,US,transcribe,transcribe,7,6911,9
+2026-12-21,US,meeting transcriber,private meeting transcriber,7,7766,10
+2026-12-21,US,voice recorder,voice recorder &amp; transcribe,7,7766,10
+2026-12-21,US,camera translator,camera translator - scan photo,7,20005,9
+2026-12-21,US,translator,translator-onetrans,7,,0
+2026-12-21,US,offline translator,offline translator: spanish hd,7,,0
+2026-12-21,US,notes recorder,ai meeting notes &amp; recorder,7,,0
+2026-12-21,US,speech to text,speech to text: online offline,8,0,10
+2026-12-21,US,offline translator,offline translator: italian,8,1878,10
+2026-12-21,US,video subtitles,ai captions: video subtitles,8,2406,10
+2026-12-21,US,translator,translator safari extension,8,2873,10
+2026-12-21,US,transcription,sagatech transcription,8,3789,10
+2026-12-21,US,meeting transcriber,scribr: ai meeting transcriber,8,3789,10
+2026-12-21,US,dictation,polish spelling &amp; dictation,8,4068,10
+2026-12-21,US,camera translator,camera translator-text grabber,8,4421,9
+2026-12-21,US,transcribe,transcribe music,8,5314,10
+2026-12-21,US,live captions,ava live captions,8,5819,10
+2026-12-21,US,notes recorder,ai meeting notes &amp; recorder free,8,7420,10
+2026-12-21,US,voice recorder,voice recorder for singing,8,8433,9
+2026-12-21,US,lecture,lecture,8,17606,10
+2026-12-21,US,voice to text,voice to text translator,8,84474,9
+2026-12-21,US,live subtitles,gametranslator: live subtitles,8,,0
+2026-12-21,US,audio to text,keepscribe: audio to text,8,,0
