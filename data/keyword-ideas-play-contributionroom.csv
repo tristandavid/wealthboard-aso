@@ -1,15 +1,15 @@
 date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,US,TFSA,tfsa,1,2,10
 2026-12-28,US,TFSA,tfsa app,2,2,10
-2026-12-28,US,TFSA,tfsa 2027,3,6,10
+2026-12-28,US,TFSA,tfsa 2027,3,5,10
 2026-12-28,US,TFSA,equitable tfsa,4,,10
-2026-12-28,US,RRSP,rrsp,1,,10
+2026-12-28,US,RRSP,rrsp,1,,8
 2026-12-28,US,RRSP,manulife rrsp,2,,10
 2026-12-28,US,RRSP,desjardins rrsp,3,,10
 2026-12-28,US,RRSP,salud responde,4,,10
 2026-12-28,US,FHSA,fhsaa,1,,10
 2026-12-28,US,FHSA,fhsaa football,2,,10
-2026-12-28,US,FHSA,fhsaa app,3,,9
+2026-12-28,US,FHSA,fhsaa app,3,,10
 2026-12-28,US,FHSA,fhsa,4,,10
 2026-12-28,US,FHSA,fhsaa golf,5,,10
 2026-12-28,US,RESP,respondent,1,,10
@@ -41,14 +41,14 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,US,CRA,cracker barrel,2,,10
 2026-12-28,US,CRA,crafting and building,3,,8
 2026-12-28,US,CRA,crazy games,4,,10
-2026-12-28,US,CRA,craftsman,5,,8
+2026-12-28,US,CRA,craftsman,5,,9
 2026-12-28,US,retirement calculator,retirement calculator,1,,10
 2026-12-28,US,retirement calculator,retirement calculator app,2,,10
 2026-12-28,US,retirement calculator,retirement calculator canada,3,,10
 2026-12-28,US,retirement calculator,retirement calculator india,4,,10
 2026-12-28,US,retirement calculator,retirement calculator australia,5,,10
 2026-12-28,CA,TFSA,tfsa,1,4,10
-2026-12-28,CA,TFSA,tfsa app,2,6,10
+2026-12-28,CA,TFSA,tfsa app,2,7,10
 2026-12-28,CA,TFSA,tfsa 2027,3,,10
 2026-12-28,CA,TFSA,equitable tfsa,4,,10
 2026-12-28,CA,RRSP,rrsp,1,,10
@@ -79,7 +79,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,CA,401k,401k finder app,3,,10
 2026-12-28,CA,401k,401k fidelity,4,,10
 2026-12-28,CA,401k,401k finder,5,,10
-2026-12-28,CA,HSA,hsa,1,,8
+2026-12-28,CA,HSA,hsa,1,,9
 2026-12-28,CA,HSA,hsa app,2,,10
 2026-12-28,CA,HSA,hsaa,3,,10
 2026-12-28,CA,HSA,hsa bank,4,,10
@@ -87,7 +87,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,CA,tax refund calculator,tax refund calculator,1,,10
 2026-12-28,CA,CRA,crave,1,,10
 2026-12-28,CA,CRA,crazy games,2,,10
-2026-12-28,CA,CRA,crafting and building,3,,8
+2026-12-28,CA,CRA,crafting and building,3,,7
 2026-12-28,CA,CRA,craigslist,4,,10
 2026-12-28,CA,CRA,crave tv app,5,,10
 2026-12-28,CA,retirement calculator,retirement calculator canada,1,,10
@@ -97,13 +97,13 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,CA,retirement calculator,retirement calculator australia,5,,10
 2026-12-28,GB,TFSA,tfsa,1,2,10
 2026-12-28,GB,TFSA,tfsa app,2,2,10
-2026-12-28,GB,TFSA,tfsa 2027,3,4,10
-2026-12-28,GB,TFSA,equitable tfsa,4,,9
+2026-12-28,GB,TFSA,tfsa 2027,3,3,10
+2026-12-28,GB,TFSA,equitable tfsa,4,,8
 2026-12-28,GB,RRSP,rrsp,1,,10
 2026-12-28,GB,RRSP,manulife rrsp,2,,10
 2026-12-28,GB,RRSP,desjardins rrsp,3,,10
-2026-12-28,GB,RRSP,salud responde,4,,10
-2026-12-28,GB,FHSA,fhsaa,1,,10
+2026-12-28,GB,RRSP,salud responde,4,,7
+2026-12-28,GB,FHSA,fhsaa,1,,8
 2026-12-28,GB,FHSA,fhsaa app,2,,10
 2026-12-28,GB,FHSA,fhsaa football,3,,10
 2026-12-28,GB,FHSA,fhsa,4,,10
@@ -130,28 +130,28 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,GB,HSA,hsa bank mobile app,1,,10
 2026-12-28,GB,HSA,h samuel,2,,10
 2026-12-28,GB,HSA,hsa bank,3,,10
-2026-12-28,GB,HSA,hsa,4,,10
+2026-12-28,GB,HSA,hsa,4,,9
 2026-12-28,GB,HSA,hsapss,5,,10
 2026-12-28,GB,tax refund calculator,tax refund calculator,1,,10
-2026-12-28,GB,CRA,crafting and building,1,,7
+2026-12-28,GB,CRA,crafting and building,1,,8
 2026-12-28,GB,CRA,crazy games,2,,10
 2026-12-28,GB,CRA,craft world,3,,10
 2026-12-28,GB,CRA,craftsman,4,,10
 2026-12-28,GB,CRA,craft,5,,10
 2026-12-28,GB,retirement calculator,retirement calculator,1,,10
 2026-12-28,GB,retirement calculator,retirement calculator app,2,,10
-2026-12-28,GB,retirement calculator,retirement calculator canada,3,,8
+2026-12-28,GB,retirement calculator,retirement calculator canada,3,,10
 2026-12-28,GB,retirement calculator,retirement calculator india,4,,10
 2026-12-28,GB,retirement calculator,retirement calculator australia,5,,10
 2026-12-28,AU,TFSA,tfsa,1,2,10
 2026-12-28,AU,TFSA,tfsa app,2,2,10
-2026-12-28,AU,TFSA,tfsa 2027,3,5,10
+2026-12-28,AU,TFSA,tfsa 2027,3,3,10
 2026-12-28,AU,TFSA,equitable tfsa,4,,10
 2026-12-28,AU,RRSP,rrsp,1,,10
 2026-12-28,AU,RRSP,manulife rrsp,2,,10
 2026-12-28,AU,RRSP,desjardins rrsp,3,,10
 2026-12-28,AU,RRSP,salud responde,4,,10
-2026-12-28,AU,FHSA,fhsaa,1,,10
+2026-12-28,AU,FHSA,fhsaa,1,,9
 2026-12-28,AU,FHSA,fhsaa app,2,,10
 2026-12-28,AU,FHSA,fhsaa football,3,,10
 2026-12-28,AU,FHSA,fhsa,4,,10
@@ -173,7 +173,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,AU,401k,401k app,1,,10
 2026-12-28,AU,401k,401k,2,,10
 2026-12-28,AU,401k,401k finder app,3,,10
-2026-12-28,AU,401k,401k fidelity,4,,8
+2026-12-28,AU,401k,401k fidelity,4,,10
 2026-12-28,AU,401k,401k finder,5,,10
 2026-12-28,AU,HSA,hsa bank mobile app,1,,10
 2026-12-28,AU,HSA,shazam,2,,10
@@ -182,11 +182,11 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,AU,HSA,shadow fight,5,,10
 2026-12-28,AU,tax refund calculator,tax refund calculator,1,,10
 2026-12-28,AU,CRA,crazy games,1,,10
-2026-12-28,AU,CRA,crafting and building,2,,8
+2026-12-28,AU,CRA,crafting and building,2,,7
 2026-12-28,AU,CRA,craft world,3,,10
 2026-12-28,AU,CRA,craft,4,,10
 2026-12-28,AU,CRA,crash bandicoot,5,,10
-2026-12-28,AU,retirement calculator,retirement calculator,1,,10
+2026-12-28,AU,retirement calculator,retirement calculator,1,,9
 2026-12-28,AU,retirement calculator,retirement calculator australia,2,,10
 2026-12-28,AU,retirement calculator,retirement calculator app,3,,10
 2026-12-28,AU,retirement calculator,retirement calculator canada,4,,10
