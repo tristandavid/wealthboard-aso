@@ -27,7 +27,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,US,TFSA,tfsa app,2,,10
 2026-12-28,US,TFSA,tfsa 2027,3,,10
 2026-12-28,US,TFSA,equitable tfsa,4,,10
-2026-12-28,US,RRSP,rrsp,1,,10
+2026-12-28,US,RRSP,rrsp,1,,8
 2026-12-28,US,RRSP,manulife rrsp,2,,10
 2026-12-28,US,RRSP,desjardins rrsp,3,,10
 2026-12-28,US,RRSP,salud responde,4,,10
@@ -60,7 +60,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,US,watchlist,watchlist pro tv,4,,10
 2026-12-28,US,watchlist,watchlist pro- movie & tv show free,5,,10
 2026-12-28,US,capital gains,capital gains tax calculator,1,,10
-2026-12-28,US,capital gains,capital gains,2,,9
+2026-12-28,US,capital gains,capital gains,2,,10
 2026-12-28,CA,dividend,dividend tracker,1,,10
 2026-12-28,CA,dividend,dividend calculator,2,,10
 2026-12-28,CA,dividend,dividend tracker canada,3,,10
@@ -111,7 +111,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,CA,stock tracker,stock tracker free,5,,10
 2026-12-28,CA,ETF tracker,etf tracker widget,1,,10
 2026-12-28,CA,ETF tracker,etf tracker,2,,10
-2026-12-28,CA,FIRE calculator,fire calculator,1,,9
+2026-12-28,CA,FIRE calculator,fire calculator,1,,10
 2026-12-28,CA,FIRE calculator,fire calculator auto,2,,10
 2026-12-28,CA,FIRE calculator,free fire calculator,3,,10
 2026-12-28,CA,FIRE calculator,free fire calculator app,4,,10
@@ -122,7 +122,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,CA,watchlist,watchlist pro tv,4,,10
 2026-12-28,CA,watchlist,watchlist stocks,5,,10
 2026-12-28,CA,capital gains,capital gains tax calculator,1,,10
-2026-12-28,CA,capital gains,capital gains,2,,10
+2026-12-28,CA,capital gains,capital gains,2,,9
 2026-12-28,GB,dividend,dividend card,1,,10
 2026-12-28,GB,dividend,dividend tracker,2,,10
 2026-12-28,GB,dividend,dividend card coop,3,,10
@@ -151,12 +151,12 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,GB,TFSA,tfsa,1,,10
 2026-12-28,GB,TFSA,tfsa app,2,,10
 2026-12-28,GB,TFSA,tfsa 2027,3,,10
-2026-12-28,GB,TFSA,equitable tfsa,4,,9
+2026-12-28,GB,TFSA,equitable tfsa,4,,8
 2026-12-28,GB,RRSP,rrsp,1,,10
 2026-12-28,GB,RRSP,manulife rrsp,2,,10
 2026-12-28,GB,RRSP,desjardins rrsp,3,,10
 2026-12-28,GB,RRSP,salud responde,4,,10
-2026-12-28,GB,Canadian stocks,canadian stocks,1,,9
+2026-12-28,GB,Canadian stocks,canadian stocks,1,,10
 2026-12-28,GB,net worth tracker,net worth tracker,1,,10
 2026-12-28,GB,net worth tracker,net worth tracker free,2,,10
 2026-12-28,GB,net worth tracker,net worth tracker india,3,,10
@@ -174,7 +174,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,GB,stock tracker,stock tracker apps for android,5,,10
 2026-12-28,GB,ETF tracker,etf tracker,1,,10
 2026-12-28,GB,ETF tracker,etf tracker widget,2,,10
-2026-12-28,GB,FIRE calculator,fire calculator,1,,9
+2026-12-28,GB,FIRE calculator,fire calculator,1,,8
 2026-12-28,GB,FIRE calculator,fire calculator auto,2,,10
 2026-12-28,GB,FIRE calculator,free fire calculator,3,,10
 2026-12-28,GB,FIRE calculator,free fire calculator app,4,,10
@@ -185,7 +185,7 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,GB,watchlist,watchlist pro- movie & tv show free,4,,10
 2026-12-28,GB,watchlist,watchlist pro tv,5,,10
 2026-12-28,GB,capital gains,capital gains tax calculator,1,,10
-2026-12-28,GB,capital gains,capital gains,2,,8
+2026-12-28,GB,capital gains,capital gains,2,,9
 2026-12-28,AU,dividend,dividend tracker,1,,10
 2026-12-28,AU,dividend,dividend card,2,,10
 2026-12-28,AU,dividend,dividend,3,,10
@@ -236,15 +236,15 @@ date,country,seed,suggestion,suggest_position,play_rank_top10,results
 2026-12-28,AU,stock tracker,stock tracker free,5,,10
 2026-12-28,AU,ETF tracker,etf tracker,1,,10
 2026-12-28,AU,ETF tracker,etf tracker widget,2,,10
-2026-12-28,AU,FIRE calculator,fire calculator,1,,9
+2026-12-28,AU,FIRE calculator,fire calculator,1,,10
 2026-12-28,AU,FIRE calculator,fire calculator auto,2,,10
 2026-12-28,AU,FIRE calculator,free fire calculator,3,,10
 2026-12-28,AU,FIRE calculator,free fire calculator app,4,,10
-2026-12-28,AU,FIRE calculator,free fire calculator lock,5,,10
+2026-12-28,AU,FIRE calculator,free fire calculator lock,5,,8
 2026-12-28,AU,watchlist,watchlist pro,1,,10
 2026-12-28,AU,watchlist,watchlist pro tv app,2,,10
 2026-12-28,AU,watchlist,watchlist,3,,10
 2026-12-28,AU,watchlist,watchlist pro tv,4,,10
 2026-12-28,AU,watchlist,watchlist pro- movie & tv show free,5,,10
 2026-12-28,AU,capital gains,capital gains tax calculator,1,,10
-2026-12-28,AU,capital gains,capital gains,2,,8
+2026-12-28,AU,capital gains,capital gains,2,,9
